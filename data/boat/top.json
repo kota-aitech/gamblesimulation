@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-28T14:57:56.073Z",
+ "builtAt": "2026-11-28T15:03:55.323Z",
  "today": "20261129",
  "nat1": 0.5498,
  "model": {
@@ -328,20 +328,64 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 6,
       "dayIdx": 3,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": false,
       "adv": 18,
       "dates": [
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261127",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 5,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 10,
+        "p": 7,
+        "b3": 2,
+        "a3": 3,
+        "retW": 960,
+        "retP": 880,
+        "retB3": 580,
+        "retA3": 2560,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 11,
+        "p": 7,
+        "b3": 4,
+        "a3": 3,
+        "retW": 880,
+        "retP": 900,
+        "retB3": 1770,
+        "retA3": 3280,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 3,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -363,6 +407,7 @@
        "shobu": [
         1,
         2,
+        3,
         4,
         6
        ],
@@ -424,7 +469,8 @@
        "lastPrelim": false,
        "shobu": [
         1,
-        4
+        4,
+        6
        ],
        "top": [
         {
@@ -484,7 +530,8 @@
        "lastPrelim": false,
        "shobu": [
         1,
-        3
+        3,
+        5
        ],
        "top": [
         {
@@ -667,8 +714,11 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
+        2,
         3,
         4,
+        5,
         6
        ],
        "top": [
@@ -728,7 +778,10 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        5
+        1,
+        4,
+        5,
+        6
        ],
        "top": [
         {
@@ -787,7 +840,9 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        3
+        1,
+        3,
+        6
        ],
        "top": [
         {
@@ -846,8 +901,10 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
         3,
-        4
+        4,
+        5
        ],
        "top": [
         {
@@ -907,6 +964,7 @@
        "lastPrelim": false,
        "shobu": [
         1,
+        4,
         5
        ],
        "top": [
@@ -1093,20 +1151,64 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 4,
       "dayIdx": 3,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": false,
       "adv": 18,
       "dates": [
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261127",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 6,
+       "res": 12,
+       "sum": {
+        "hit1": 7,
+        "in3": 11,
+        "p": 8,
+        "b3": 4,
+        "a3": 3,
+        "retW": 1180,
+        "retP": 1050,
+        "retB3": 1280,
+        "retA3": 3930,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 6,
+       "res": 12,
+       "sum": {
+        "hit1": 4,
+        "in3": 9,
+        "p": 7,
+        "b3": 1,
+        "a3": 2,
+        "retW": 580,
+        "retP": 840,
+        "retB3": 160,
+        "retA3": 1650,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 3,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -1122,15 +1224,10 @@
        "close": "10:45",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
-       "phase": "予選",
+       "oddsKind": "pre",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        3,
-        4,
-        6
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 5,
@@ -1185,11 +1282,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        4
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -1244,12 +1339,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        2,
-        4
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 3,
@@ -1304,13 +1396,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        4,
-        6
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 2,
@@ -1365,12 +1453,9 @@
        "cls": "ウインウイン",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        2
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 4,
@@ -1425,12 +1510,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        2,
-        5
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -1485,13 +1567,9 @@
        "cls": "ウインウイン",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        2,
-        4,
-        6
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -1546,13 +1624,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        5,
-        6
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 4,
@@ -1607,11 +1681,9 @@
        "cls": "戸田特賞",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        4
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -1666,11 +1738,9 @@
        "cls": "戸田特賞",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        2
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -1725,7 +1795,7 @@
        "cls": "戸田特選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
        "top": [
@@ -1782,12 +1852,9 @@
        "cls": "記者選抜戦",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        4,
-        6
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -1853,9 +1920,9 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 6,
       "dayIdx": 4,
-      "lastPrelim": false,
+      "lastPrelim": true,
       "hasSemi": false,
       "hasFinal": false,
       "adv": 18,
@@ -1970,9 +2037,9 @@
        "close": "10:59",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         1,
         4,
@@ -2033,7 +2100,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         1,
         2,
@@ -2094,7 +2161,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         1,
         6
@@ -2154,7 +2221,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         3
        ],
@@ -2213,7 +2280,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         4
        ],
@@ -2272,7 +2339,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         2,
         4
@@ -2332,7 +2399,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         1,
         2,
@@ -2393,7 +2460,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         4,
         5
@@ -2453,7 +2520,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [],
        "top": [
         {
@@ -2510,7 +2577,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         4
        ],
@@ -2569,7 +2636,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         2
        ],
@@ -2628,7 +2695,7 @@
        "level": "pre",
        "oddsKind": null,
        "phase": "予選",
-       "lastPrelim": false,
+       "lastPrelim": true,
        "shobu": [
         5
        ],
@@ -2697,7 +2764,7 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 6,
       "dayIdx": 1,
       "lastPrelim": false,
       "hasSemi": false,
@@ -2726,7 +2793,7 @@
        "close": "10:32",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [],
@@ -2783,7 +2850,7 @@
        "close": "10:59",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [],
@@ -3422,7 +3489,7 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 6,
       "dayIdx": 2,
       "lastPrelim": false,
       "hasSemi": false,
@@ -3495,13 +3562,12 @@
        "close": "10:28",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
         2,
-        4,
-        6
+        4
        ],
        "top": [
         {
@@ -3556,11 +3622,10 @@
        "close": "10:53",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        1,
         6
        ],
        "top": [
@@ -3677,8 +3742,7 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        2,
-        4
+        2
        ],
        "top": [
         {
@@ -3793,11 +3857,7 @@
        "oddsKind": null,
        "phase": "予選",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        2,
-        4
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -3854,9 +3914,7 @@
        "oddsKind": null,
        "phase": "予選",
        "lastPrelim": false,
-       "shobu": [
-        4
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -3914,7 +3972,6 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        2,
         5
        ],
        "top": [
@@ -4218,20 +4275,64 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 6,
       "dayIdx": 3,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": false,
       "adv": 18,
       "dates": [
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261127",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 7,
+        "in3": 11,
+        "p": 9,
+        "b3": 7,
+        "a3": 5,
+        "retW": 1160,
+        "retP": 1000,
+        "retB3": 1590,
+        "retA3": 2900,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 4,
+       "res": 12,
+       "sum": {
+        "hit1": 4,
+        "in3": 11,
+        "p": 5,
+        "b3": 5,
+        "a3": 3,
+        "retW": 610,
+        "retP": 640,
+        "retB3": 1550,
+        "retA3": 2650,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 3,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -4251,7 +4352,10 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        5
+        1,
+        4,
+        5,
+        6
        ],
        "top": [
         {
@@ -4310,7 +4414,10 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
+        2,
         3,
+        4,
         5,
         6
        ],
@@ -4372,7 +4479,10 @@
        "lastPrelim": false,
        "shobu": [
         1,
-        3
+        2,
+        3,
+        5,
+        6
        ],
        "top": [
         {
@@ -4431,7 +4541,10 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        3
+        1,
+        3,
+        4,
+        6
        ],
        "top": [
         {
@@ -4490,7 +4603,9 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        5
+        1,
+        5,
+        6
        ],
        "top": [
         {
@@ -4549,7 +4664,11 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        2
+        1,
+        2,
+        3,
+        5,
+        6
        ],
        "top": [
         {
@@ -4670,7 +4789,10 @@
        "lastPrelim": false,
        "shobu": [
         1,
-        4
+        3,
+        4,
+        5,
+        6
        ],
        "top": [
         {
@@ -4731,7 +4853,9 @@
        "shobu": [
         1,
         2,
-        3
+        3,
+        4,
+        5
        ],
        "top": [
         {
@@ -4792,6 +4916,7 @@
        "shobu": [
         1,
         3,
+        5,
         6
        ],
        "top": [
@@ -4852,6 +4977,7 @@
        "lastPrelim": false,
        "shobu": [
         2,
+        3,
         4
        ],
        "top": [
@@ -4978,20 +5104,130 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
-      "dayIdx": 296,
+      "days": 6,
+      "dayIdx": 6,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": true,
       "adv": 18,
       "dates": [
+       "20261124",
+       "20261125",
+       "20261126",
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261124",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 8,
+        "in3": 10,
+        "p": 8,
+        "b3": 1,
+        "a3": 3,
+        "retW": 1140,
+        "retP": 840,
+        "retB3": 510,
+        "retA3": 2690,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261125",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 9,
+       "res": 12,
+       "sum": {
+        "hit1": 9,
+        "in3": 10,
+        "p": 11,
+        "b3": 1,
+        "a3": 2,
+        "retW": 1130,
+        "retP": 1190,
+        "retB3": 380,
+        "retA3": 2440,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261126",
+       "dayIdx": 3,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 7,
+        "in3": 12,
+        "p": 8,
+        "b3": 2,
+        "a3": 2,
+        "retW": 1090,
+        "retP": 1050,
+        "retB3": 750,
+        "retA3": 2310,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261127",
+       "dayIdx": 4,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 7,
+        "in3": 10,
+        "p": 10,
+        "b3": 3,
+        "a3": 4,
+        "retW": 1000,
+        "retP": 1140,
+        "retB3": 1530,
+        "retA3": 4120,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 5,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 10,
+       "res": 12,
+       "sum": {
+        "hit1": 10,
+        "in3": 11,
+        "p": 11,
+        "b3": 1,
+        "a3": 7,
+        "retW": 1310,
+        "retP": 1160,
+        "retB3": 590,
+        "retA3": 7380,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 6,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -5007,7 +5243,7 @@
        "close": "10:26",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -5064,7 +5300,7 @@
        "close": "10:53",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -5703,20 +5939,64 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 6,
       "dayIdx": 3,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": false,
       "adv": 18,
       "dates": [
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261127",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 5,
+       "res": 12,
+       "sum": {
+        "hit1": 7,
+        "in3": 10,
+        "p": 10,
+        "b3": 4,
+        "a3": 2,
+        "retW": 1160,
+        "retP": 1310,
+        "retB3": 1140,
+        "retA3": 1890,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 7,
+        "in3": 12,
+        "p": 10,
+        "b3": 2,
+        "a3": 5,
+        "retW": 930,
+        "retP": 1280,
+        "retB3": 540,
+        "retA3": 5660,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 3,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -5732,11 +6012,14 @@
        "close": "10:35",
        "cls": "朝からセンプ",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
         2,
+        4,
+        5,
         6
        ],
        "top": [
@@ -5792,13 +6075,14 @@
        "close": "11:02",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
         1,
         2,
         3,
+        4,
         6
        ],
        "top": [
@@ -5858,6 +6142,7 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
         2,
         3,
         5,
@@ -5920,6 +6205,7 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
         2,
         4,
         5
@@ -5981,6 +6267,7 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
         3,
         4,
         5
@@ -6042,7 +6329,9 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        1
+        1,
+        3,
+        6
        ],
        "top": [
         {
@@ -6101,7 +6390,9 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        3
+        2,
+        3,
+        6
        ],
        "top": [
         {
@@ -6280,7 +6571,10 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        2
+        2,
+        3,
+        4,
+        5
        ],
        "top": [
         {
@@ -6339,6 +6633,7 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
         3,
         4,
         6
@@ -6400,6 +6695,7 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        4,
         6
        ],
        "top": [
@@ -6467,20 +6763,64 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 6,
       "dayIdx": 3,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": false,
       "adv": 18,
       "dates": [
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261127",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 11,
+        "p": 8,
+        "b3": 4,
+        "a3": 2,
+        "retW": 970,
+        "retP": 1340,
+        "retB3": 1580,
+        "retA3": 2270,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 8,
+        "in3": 11,
+        "p": 11,
+        "b3": 5,
+        "a3": 3,
+        "retW": 1540,
+        "retP": 1420,
+        "retB3": 1390,
+        "retA3": 5130,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 3,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -6518,11 +6858,12 @@
        "close": "08:35",
        "cls": "とるならなる",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        3,
+        2,
+        5,
         6
        ],
        "top": [
@@ -6578,12 +6919,11 @@
        "close": "09:01",
        "cls": "どーなるなる",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
         1,
-        3,
         4
        ],
        "top": [
@@ -6639,14 +6979,11 @@
        "close": "09:27",
        "cls": "どきどきなる",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        1,
-        2,
-        5,
-        6
+        5
        ],
        "top": [
         {
@@ -6701,10 +7038,11 @@
        "close": "09:53",
        "cls": "とにかくなる",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
         2,
         5,
         6
@@ -6762,11 +7100,10 @@
        "close": "10:20",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        3,
         4
        ],
        "top": [
@@ -6822,11 +7159,10 @@
        "close": "10:49",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        1,
         3,
         5
        ],
@@ -6887,7 +7223,8 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        4
+        1,
+        5
        ],
        "top": [
         {
@@ -6948,7 +7285,7 @@
        "shobu": [
         1,
         4,
-        6
+        5
        ],
        "top": [
         {
@@ -7007,9 +7344,9 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
+        1,
         3,
-        4,
-        6
+        4
        ],
        "top": [
         {
@@ -7069,7 +7406,6 @@
        "lastPrelim": false,
        "shobu": [
         2,
-        4,
         6
        ],
        "top": [
@@ -7128,10 +7464,7 @@
        "oddsKind": null,
        "phase": "予選",
        "lastPrelim": false,
-       "shobu": [
-        3,
-        5
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -7189,8 +7522,7 @@
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [
-        3,
-        6
+        3
        ],
        "top": [
         {
@@ -7257,20 +7589,86 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
-      "dayIdx": 5,
+      "days": 5,
+      "dayIdx": 4,
       "lastPrelim": false,
       "hasSemi": true,
       "hasFinal": false,
       "adv": 18,
       "dates": [
+       "20261125",
+       "20261126",
+       "20261127",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261125",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 6,
+       "res": 12,
+       "sum": {
+        "hit1": 5,
+        "in3": 9,
+        "p": 8,
+        "b3": 2,
+        "a3": 1,
+        "retW": 880,
+        "retP": 870,
+        "retB3": 740,
+        "retA3": 1030,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261126",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 9,
+        "in3": 11,
+        "p": 10,
+        "b3": 2,
+        "a3": 4,
+        "retW": 1920,
+        "retP": 1190,
+        "retB3": 700,
+        "retA3": 4920,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261127",
+       "dayIdx": 3,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 6,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 11,
+        "p": 8,
+        "b3": 2,
+        "a3": 2,
+        "retW": 1100,
+        "retP": 980,
+        "retB3": 550,
+        "retA3": 2070,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 4,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -8004,20 +8402,108 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
-      "dayIdx": 235,
+      "days": 5,
+      "dayIdx": 5,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": true,
       "adv": 18,
       "dates": [
+       "20261125",
+       "20261126",
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261125",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 5,
+       "res": 12,
+       "sum": {
+        "hit1": 5,
+        "in3": 9,
+        "p": 6,
+        "b3": 2,
+        "a3": 1,
+        "retW": 970,
+        "retP": 690,
+        "retB3": 700,
+        "retA3": 1450,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261126",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 8,
+        "in3": 12,
+        "p": 9,
+        "b3": 8,
+        "a3": 3,
+        "retW": 1400,
+        "retP": 1270,
+        "retB3": 2620,
+        "retA3": 3030,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261127",
+       "dayIdx": 3,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 8,
+        "in3": 11,
+        "p": 9,
+        "b3": 2,
+        "a3": 3,
+        "retW": 1200,
+        "retP": 1230,
+        "retB3": 600,
+        "retA3": 2800,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 4,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 11,
+        "p": 9,
+        "b3": 4,
+        "a3": 5,
+        "retW": 720,
+        "retP": 1080,
+        "retB3": 1500,
+        "retA3": 4150,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 5,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -8055,7 +8541,7 @@
        "close": "10:19",
        "cls": "ファーストB",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -8112,7 +8598,7 @@
        "close": "10:44",
        "cls": "一般戦",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -8751,20 +9237,130 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 6,
       "dayIdx": 6,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": true,
       "adv": 18,
       "dates": [
+       "20261124",
+       "20261125",
+       "20261126",
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261124",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 5,
+       "res": 12,
+       "sum": {
+        "hit1": 4,
+        "in3": 9,
+        "p": 9,
+        "b3": 1,
+        "a3": 1,
+        "retW": 660,
+        "retP": 1120,
+        "retB3": 280,
+        "retA3": 800,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261125",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 4,
+       "res": 12,
+       "sum": {
+        "hit1": 4,
+        "in3": 11,
+        "p": 10,
+        "b3": 4,
+        "a3": 1,
+        "retW": 470,
+        "retP": 1450,
+        "retB3": 1120,
+        "retA3": 2010,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261126",
+       "dayIdx": 3,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 5,
+       "res": 12,
+       "sum": {
+        "hit1": 5,
+        "in3": 10,
+        "p": 6,
+        "b3": 1,
+        "a3": 1,
+        "retW": 770,
+        "retP": 680,
+        "retB3": 360,
+        "retA3": 730,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261127",
+       "dayIdx": 4,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 4,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 11,
+        "p": 8,
+        "b3": 4,
+        "a3": 2,
+        "retW": 890,
+        "retP": 1090,
+        "retB3": 1120,
+        "retA3": 1770,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 5,
+       "n": 12,
+       "done": 6,
+       "pred": 6,
+       "c1": 3,
+       "res": 6,
+       "sum": {
+        "hit1": 3,
+        "in3": 6,
+        "p": 4,
+        "b3": 1,
+        "a3": 2,
+        "retW": 430,
+        "retP": 420,
+        "retB3": 270,
+        "retA3": 1290,
+        "betA3": 1800
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 6,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -8802,7 +9398,7 @@
        "close": "08:51",
        "cls": "朝トク一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -8859,7 +9455,7 @@
        "close": "09:17",
        "cls": "狙いトク一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -8916,7 +9512,7 @@
        "close": "09:43",
        "cls": "決めトク一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -8973,7 +9569,7 @@
        "close": "10:09",
        "cls": "ガチトク一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -9030,7 +9626,7 @@
        "close": "10:37",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -9087,7 +9683,7 @@
        "close": "11:06",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -9498,7 +10094,7 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 7,
       "dayIdx": 1,
       "lastPrelim": false,
       "hasSemi": false,
@@ -10241,20 +10837,86 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 4,
       "dayIdx": 4,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": true,
       "adv": 18,
       "dates": [
+       "20261125",
+       "20261126",
+       "20261127",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261125",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 7,
+        "in3": 11,
+        "p": 12,
+        "b3": 3,
+        "a3": 5,
+        "retW": 1140,
+        "retP": 1450,
+        "retB3": 890,
+        "retA3": 4170,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261126",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 7,
+        "in3": 11,
+        "p": 11,
+        "b3": 2,
+        "a3": 1,
+        "retW": 950,
+        "retP": 1180,
+        "retB3": 520,
+        "retA3": 380,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261127",
+       "dayIdx": 3,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 9,
+        "p": 7,
+        "b3": 1,
+        "a3": 0,
+        "retW": 660,
+        "retP": 710,
+        "retB3": 380,
+        "retA3": 0,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 4,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -10984,20 +11646,86 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 5,
       "dayIdx": 4,
       "lastPrelim": false,
       "hasSemi": true,
       "hasFinal": false,
       "adv": 18,
       "dates": [
+       "20261126",
+       "20261127",
+       "20261128",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261126",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 8,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 10,
+        "p": 7,
+        "b3": 2,
+        "a3": 2,
+        "retW": 1130,
+        "retP": 900,
+        "retB3": 550,
+        "retA3": 1270,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261127",
+       "dayIdx": 2,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 5,
+       "res": 12,
+       "sum": {
+        "hit1": 6,
+        "in3": 9,
+        "p": 7,
+        "b3": 2,
+        "a3": 1,
+        "retW": 1060,
+        "retP": 840,
+        "retB3": 540,
+        "retA3": 1150,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261128",
+       "dayIdx": 3,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 3,
+        "in3": 11,
+        "p": 9,
+        "b3": 5,
+        "a3": 3,
+        "retW": 530,
+        "retP": 1050,
+        "retB3": 1620,
+        "retA3": 3180,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 4,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -11013,7 +11741,7 @@
        "close": "08:43",
        "cls": "朝1戦",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -11070,7 +11798,7 @@
        "close": "09:09",
        "cls": "モー2ング戦",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -11127,7 +11855,7 @@
        "close": "09:35",
        "cls": "3ライズ戦",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -11184,7 +11912,7 @@
        "close": "10:01",
        "cls": "おは4戦",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -11241,7 +11969,7 @@
        "close": "10:30",
        "cls": "レッツ5戦",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -11298,7 +12026,7 @@
        "close": "11:04",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -11709,20 +12437,42 @@
      },
      "rec": null,
      "meet": {
-      "days": null,
+      "days": 3,
       "dayIdx": 2,
       "lastPrelim": false,
       "hasSemi": false,
       "hasFinal": false,
       "adv": 18,
       "dates": [
+       "20261127",
        "20261129"
       ]
      },
      "log": [
       {
-       "date": "20261129",
+       "date": "20261127",
        "dayIdx": 1,
+       "n": 12,
+       "done": 12,
+       "pred": 12,
+       "c1": 7,
+       "res": 12,
+       "sum": {
+        "hit1": 8,
+        "in3": 11,
+        "p": 10,
+        "b3": 2,
+        "a3": 2,
+        "retW": 1030,
+        "retP": 1070,
+        "retB3": 570,
+        "retA3": 690,
+        "betA3": 3600
+       }
+      },
+      {
+       "date": "20261129",
+       "dayIdx": 2,
        "n": 12,
        "done": 0,
        "pred": 0,
@@ -11761,13 +12511,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        3,
-        4
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -11822,12 +12568,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        5
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 3,
@@ -11882,11 +12625,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        6
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -11941,11 +12682,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        3
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 2,
@@ -12000,12 +12739,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        6
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -12060,11 +12796,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        5
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 2,
@@ -12119,11 +12853,9 @@
        "cls": "予選進入固定",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        4
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -12178,11 +12910,9 @@
        "cls": "予選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        2
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -12237,12 +12967,9 @@
        "cls": "予選特賞",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        4
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -12297,13 +13024,9 @@
        "cls": "予選特賞",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        2,
-        5
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -12358,11 +13081,9 @@
        "cls": "予選特選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        3
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
@@ -12417,12 +13138,9 @@
        "cls": "予選特選",
        "level": "pre",
        "oddsKind": null,
-       "phase": "予選",
+       "phase": "一般",
        "lastPrelim": false,
-       "shobu": [
-        1,
-        3
-       ],
+       "shobu": [],
        "top": [
         {
          "lane": 1,
