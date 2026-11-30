@@ -13,7 +13,8 @@ const VIEWS = readJSON('data/jc/views.json', {});
 const R = readJSON('data/jra/races.json');
 let race = null; for (const d of R?.days || []) for (const v of d.venues || []) for (const r of v.races || []) if (r.raceId === RACE_ID) race = { ...r, date: d.date, venue: v.name || v.venue };
 const prevOut = readJSON('data/jc/jc.json');
-if (!race && prevOut?.race) race = prevOut.race;       // 出馬表が races.json から外れたあと（レース後）は最後の版を残す
+// 出馬表が races.json から外れたあと（レース後）は最後の版をそのまま残す。保存した版は馬ごとの元データ（horses）を落としているので作り直さない
+if (!race && prevOut?.race) { console.log(`-> ${RACE_ID} は races.json から外れた（レース後）。jc.json / jc.html は最後の版のまま`); process.exit(0); }
 if (!race) { console.error(`races.json に ${RACE_ID} が無い`); process.exit(1); }
 
 /* ---------- 過去の結果を1回なめる ---------- */
