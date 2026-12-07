@@ -1,7 +1,7 @@
 {
  "track": "船橋",
  "meta": {
-  "builtAt": "2026-12-07T09:15:52.408Z",
+  "builtAt": "2026-12-07T09:51:01.240Z",
   "model": "data/nankan/model.live.json",
   "payLabels": [
    [
@@ -38,68 +38,68 @@
    ]
   ],
   "summary": {
-   "races": 115,
-   "winRate": 0.3391,
-   "winInTop3": 0.687,
+   "races": 116,
+   "winRate": 0.3362,
+   "winInTop3": 0.6897,
    "tally": {
     "ev_umaren": {
-     "races": 109,
-     "cost": 17700,
+     "races": 110,
+     "cost": 18000,
      "ret": 12620,
      "hits": 6,
-     "pts": 177,
-     "roi": 0.713,
-     "hitRate": 0.055,
+     "pts": 180,
+     "roi": 0.7011,
+     "hitRate": 0.0545,
      "avgPts": 1.6
     },
     "ev_sanpuku": {
-     "races": 109,
-     "cost": 41200,
-     "ret": 39370,
-     "hits": 7,
-     "pts": 412,
-     "roi": 0.9556,
-     "hitRate": 0.0642,
+     "races": 110,
+     "cost": 41500,
+     "ret": 41660,
+     "hits": 8,
+     "pts": 415,
+     "roi": 1.0039,
+     "hitRate": 0.0727,
      "avgPts": 3.8
     },
     "box3_umaren": {
-     "races": 115,
-     "cost": 34500,
-     "ret": 27630,
-     "hits": 41,
-     "pts": 345,
-     "roi": 0.8009,
-     "hitRate": 0.3565,
+     "races": 116,
+     "cost": 34800,
+     "ret": 28160,
+     "hits": 42,
+     "pts": 348,
+     "roi": 0.8092,
+     "hitRate": 0.3621,
      "avgPts": 3
     },
     "box3_sanpuku": {
-     "races": 115,
-     "cost": 11500,
+     "races": 116,
+     "cost": 11600,
      "ret": 6270,
      "hits": 13,
-     "pts": 115,
-     "roi": 0.5452,
-     "hitRate": 0.113,
+     "pts": 116,
+     "roi": 0.5405,
+     "hitRate": 0.1121,
      "avgPts": 1
     },
     "box4_umaren": {
-     "races": 115,
-     "cost": 69000,
-     "ret": 41490,
-     "hits": 55,
-     "pts": 690,
-     "roi": 0.6013,
-     "hitRate": 0.4783,
+     "races": 116,
+     "cost": 69600,
+     "ret": 42020,
+     "hits": 56,
+     "pts": 696,
+     "roi": 0.6037,
+     "hitRate": 0.4828,
      "avgPts": 6
     },
     "box4_sanpuku": {
-     "races": 115,
-     "cost": 46000,
+     "races": 116,
+     "cost": 46400,
      "ret": 30000,
      "hits": 32,
-     "pts": 460,
-     "roi": 0.6522,
-     "hitRate": 0.2783,
+     "pts": 464,
+     "roi": 0.6466,
+     "hitRate": 0.2759,
      "avgPts": 4
     }
    },
@@ -639,13 +639,13 @@
       },
       "ev_sanpuku": {
        "races": 10,
-       "cost": 2800,
+       "cost": 2900,
        "ret": 8900,
        "hits": 2,
-       "pts": 28,
-       "roi": 3.1786,
+       "pts": 29,
+       "roi": 3.069,
        "hitRate": 0.2,
-       "avgPts": 2.8
+       "avgPts": 2.9
       },
       "box3_umaren": {
        "races": 12,
@@ -712,13 +712,13 @@
       },
       "ev_sanpuku": {
        "races": 10,
-       "cost": 3500,
+       "cost": 3400,
        "ret": 0,
        "hits": 0,
-       "pts": 35,
+       "pts": 34,
        "roi": 0,
        "hitRate": 0,
-       "avgPts": 3.5
+       "avgPts": 3.4
       },
       "box3_umaren": {
        "races": 12,
@@ -770,76 +770,76 @@
     },
     "12/7(月) 第1日": {
      "date": "2026-12-07",
-     "races": 7,
+     "races": 8,
      "win": 5,
-     "top3": 6,
+     "top3": 7,
      "tally": {
       "ev_umaren": {
-       "races": 7,
-       "cost": 900,
+       "races": 8,
+       "cost": 1200,
        "ret": 0,
        "hits": 0,
-       "pts": 9,
+       "pts": 12,
        "roi": 0,
        "hitRate": 0,
-       "avgPts": 1.3
+       "avgPts": 1.5
       },
       "ev_sanpuku": {
-       "races": 7,
-       "cost": 2400,
-       "ret": 0,
-       "hits": 0,
-       "pts": 24,
-       "roi": 0,
-       "hitRate": 0,
+       "races": 8,
+       "cost": 2700,
+       "ret": 2290,
+       "hits": 1,
+       "pts": 27,
+       "roi": 0.8481,
+       "hitRate": 0.125,
        "avgPts": 3.4
       },
       "box3_umaren": {
-       "races": 7,
-       "cost": 2100,
-       "ret": 450,
-       "hits": 1,
-       "pts": 21,
-       "roi": 0.2143,
-       "hitRate": 0.1429,
+       "races": 8,
+       "cost": 2400,
+       "ret": 980,
+       "hits": 2,
+       "pts": 24,
+       "roi": 0.4083,
+       "hitRate": 0.25,
        "avgPts": 3
       },
       "box3_sanpuku": {
-       "races": 7,
-       "cost": 700,
+       "races": 8,
+       "cost": 800,
        "ret": 0,
        "hits": 0,
-       "pts": 7,
+       "pts": 8,
        "roi": 0,
        "hitRate": 0,
        "avgPts": 1
       },
       "box4_umaren": {
-       "races": 7,
-       "cost": 4200,
-       "ret": 2350,
-       "hits": 3,
-       "pts": 42,
-       "roi": 0.5595,
-       "hitRate": 0.4286,
+       "races": 8,
+       "cost": 4800,
+       "ret": 2880,
+       "hits": 4,
+       "pts": 48,
+       "roi": 0.6,
+       "hitRate": 0.5,
        "avgPts": 6
       },
       "box4_sanpuku": {
-       "races": 7,
-       "cost": 2800,
+       "races": 8,
+       "cost": 3200,
        "ret": 2900,
        "hits": 3,
-       "pts": 28,
-       "roi": 1.0357,
-       "hitRate": 0.4286,
+       "pts": 32,
+       "roi": 0.9063,
+       "hitRate": 0.375,
        "avgPts": 4
       }
      },
      "oddsSrc": {
-      "締切前": 7
+      "締切前": 8
      },
-     "winRate": 0.7143,
-     "top3Rate": 0.8571
+     "winRate": 0.625,
+     "top3Rate": 0.875
     }
    },
    "byGrade": {
@@ -880,38 +880,38 @@
      }
     },
     "S": {
-     "races": 6,
-     "pre": 6,
+     "races": 7,
+     "pre": 7,
      "tally": {
       "box4_sanpuku": {
-       "races": 6,
-       "cost": 2400,
+       "races": 7,
+       "cost": 2800,
        "ret": 1560,
        "hits": 3,
-       "pts": 24,
-       "roi": 0.65,
-       "hitRate": 0.5,
+       "pts": 28,
+       "roi": 0.5571,
+       "hitRate": 0.4286,
        "avgPts": 4
       },
       "box3_sanpuku": {
-       "races": 6,
-       "cost": 600,
+       "races": 7,
+       "cost": 700,
        "ret": 1250,
        "hits": 2,
-       "pts": 6,
-       "roi": 2.0833,
-       "hitRate": 0.3333,
+       "pts": 7,
+       "roi": 1.7857,
+       "hitRate": 0.2857,
        "avgPts": 1
       },
       "ev_umaren": {
-       "races": 6,
-       "cost": 2300,
+       "races": 7,
+       "cost": 2600,
        "ret": 0,
        "hits": 0,
-       "pts": 23,
+       "pts": 26,
        "roi": 0,
        "hitRate": 0,
-       "avgPts": 3.8
+       "avgPts": 3.7
       }
      }
     },
@@ -6344,7 +6344,7 @@
      "umaren": 1.23,
      "sanpuku": 1.21
     },
-    "conf": 0.103,
+    "conf": 0.104,
     "oddsSrc": "暫定(発走218分前)",
     "hit": {
      "win": false,
@@ -11299,7 +11299,7 @@
     "grade": "A",
     "ev": {
      "umaren": 1.48,
-     "sanpuku": 1.83
+     "sanpuku": 1.82
     },
     "conf": 0.198,
     "oddsSrc": "暫定(発走34分前)",
@@ -13373,7 +13373,7 @@
      "umaren": 1.27,
      "sanpuku": 1.98
     },
-    "conf": 0.14,
+    "conf": 0.141,
     "oddsSrc": "締切前(発走9分前)",
     "hit": {
      "win": true,
@@ -14074,7 +14074,7 @@
      "umaren": 0.92,
      "sanpuku": 0.86
     },
-    "conf": 0.087,
+    "conf": 0.088,
     "oddsSrc": "締切前(発走9分前)",
     "hit": {
      "win": false,
@@ -14240,7 +14240,7 @@
      "umaren": 1.56,
      "sanpuku": 1.88
     },
-    "conf": 0.156,
+    "conf": 0.155,
     "oddsSrc": "締切前(発走8分前)",
     "hit": {
      "win": false,
@@ -15964,12 +15964,13 @@
       ]
      },
      "sanpuku": {
-      "pts": 3,
-      "cost": 300,
+      "pts": 4,
+      "cost": 400,
       "ret": 0,
       "hit": false,
       "buy": [
        "1-4-9",
+       "1-6-7",
        "4-7-9",
        "7-8-9"
       ]
@@ -18964,8 +18965,8 @@
     "weather": "晴",
     "grade": "B",
     "ev": {
-     "umaren": 1.17,
-     "sanpuku": 1
+     "umaren": 1.16,
+     "sanpuku": 0.99
     },
     "conf": 0.162,
     "oddsSrc": "締切前(発走9分前)",
@@ -18985,13 +18986,11 @@
       ]
      },
      "sanpuku": {
-      "pts": 1,
-      "cost": 100,
+      "pts": 0,
+      "cost": 0,
       "ret": 0,
       "hit": false,
-      "buy": [
-       "4-7-12"
-      ]
+      "buy": []
      },
      "box3": {
       "umaren": {
@@ -20339,8 +20338,8 @@
     "weather": "小雨",
     "grade": "S",
     "ev": {
-     "umaren": 1.62,
-     "sanpuku": 2.01
+     "umaren": 1.61,
+     "sanpuku": 2
     },
     "conf": 0.131,
     "oddsSrc": "締切前(発走9分前)",
@@ -20668,6 +20667,180 @@
        "c": "10-6-3",
        "yen": 3970,
        "pop": 2
+      }
+     ]
+    }
+   },
+   {
+    "r": 8,
+    "time": "18:30",
+    "dist": 1200,
+    "n": 12,
+    "cls": "柊スプリント Ｂ３ 選抜馬イ",
+    "date": "2026-12-07",
+    "baba": "稍重",
+    "weather": "小雨",
+    "grade": "S",
+    "ev": {
+     "umaren": 1.5,
+     "sanpuku": 1.47
+    },
+    "conf": 0.158,
+    "oddsSrc": "締切前(発走9分前)",
+    "hit": {
+     "win": false,
+     "winInTop3": true,
+     "exact3": false
+    },
+    "betResult": {
+     "umaren": {
+      "pts": 3,
+      "cost": 300,
+      "ret": 0,
+      "hit": false,
+      "buy": [
+       "9-10",
+       "1-9",
+       "4-10"
+      ]
+     },
+     "sanpuku": {
+      "pts": 3,
+      "cost": 300,
+      "ret": 2290,
+      "hit": true,
+      "buy": [
+       "1-9-10",
+       "1-4-10",
+       "1-6-10"
+      ]
+     },
+     "box3": {
+      "umaren": {
+       "pts": 3,
+       "cost": 300,
+       "ret": 530,
+       "hit": true,
+       "buy": [
+        "5-10",
+        "5-1",
+        "10-1"
+       ]
+      },
+      "sanpuku": {
+       "pts": 1,
+       "cost": 100,
+       "ret": 0,
+       "hit": false,
+       "buy": [
+        "5-10-1"
+       ]
+      }
+     },
+     "box4": {
+      "umaren": {
+       "pts": 6,
+       "cost": 600,
+       "ret": 530,
+       "hit": true,
+       "buy": [
+        "5-10",
+        "5-1",
+        "5-9",
+        "10-1",
+        "10-9",
+        "1-9"
+       ]
+      },
+      "sanpuku": {
+       "pts": 4,
+       "cost": 400,
+       "ret": 0,
+       "hit": false,
+       "buy": [
+        "5-10-1",
+        "5-10-9",
+        "5-1-9",
+        "10-1-9"
+       ]
+      }
+     }
+    },
+    "pay": {
+     "tan": [
+      {
+       "c": "10",
+       "yen": 320,
+       "pop": 2
+      }
+     ],
+     "fuku": [
+      {
+       "c": "10",
+       "yen": 170,
+       "pop": 3
+      },
+      {
+       "c": "1",
+       "yen": 160,
+       "pop": 2
+      },
+      {
+       "c": "4",
+       "yen": 250,
+       "pop": 5
+      }
+     ],
+     "umaren": [
+      {
+       "c": "1-10",
+       "yen": 530,
+       "pop": 1
+      }
+     ],
+     "wakutan": [
+      {
+       "c": "7-1",
+       "yen": 990,
+       "pop": 4
+      }
+     ],
+     "umatan": [
+      {
+       "c": "10-1",
+       "yen": 960,
+       "pop": 2
+      }
+     ],
+     "wide": [
+      {
+       "c": "1-10",
+       "yen": 320,
+       "pop": 3
+      },
+      {
+       "c": "4-10",
+       "yen": 860,
+       "pop": 10
+      },
+      {
+       "c": "1-4",
+       "yen": 920,
+       "pop": 11
+      }
+     ],
+     "sanpuku": [
+      {
+       "c": "1-4-10",
+       "yen": 2290,
+       "pop": 6
+      }
+     ],
+     "santan": [
+      {
+       "c": "10-1-4",
+       "yen": 7920,
+       "pop": 14
       }
      ]
     }
@@ -25786,7 +25959,7 @@
     "jockey": "岡村健司",
     "trainer": "阿井正",
     "mark": "",
-    "win": 0.026,
+    "win": 0.025,
     "odds": 40,
     "pop": null,
     "pos": null,
@@ -30198,7 +30371,7 @@
     "jockey": "沖響主",
     "trainer": "石井勝",
     "mark": "",
-    "win": 0.023,
+    "win": 0.024,
     "odds": 38.9,
     "pop": null,
     "pos": null,
@@ -33130,7 +33303,7 @@
     "jockey": "所蛍",
     "trainer": "岩崎真",
     "mark": "",
-    "win": 0.038,
+    "win": 0.039,
     "odds": 32.2,
     "pop": 8,
     "pos": 3,
@@ -33242,7 +33415,7 @@
     "jockey": "岡村健司",
     "trainer": "渋谷博",
     "mark": "▲",
-    "win": 0.193,
+    "win": 0.191,
     "odds": 5.1,
     "pop": null,
     "pos": null,
@@ -34844,7 +35017,7 @@
     "jockey": "山本大翔",
     "trainer": "山田信",
     "mark": "○",
-    "win": 0.123,
+    "win": 0.124,
     "odds": 6.5,
     "pop": null,
     "pos": null,
@@ -35978,7 +36151,7 @@
     "jockey": "岡村健司",
     "trainer": "渋谷博",
     "mark": "",
-    "win": 0.021,
+    "win": 0.02,
     "odds": 66.3,
     "pop": null,
     "pos": null,
@@ -37694,7 +37867,7 @@
     "jockey": "山本大翔",
     "trainer": "石井勝",
     "mark": "",
-    "win": 0.043,
+    "win": 0.044,
     "odds": 26.3,
     "pop": null,
     "pos": null,
@@ -37750,7 +37923,7 @@
     "jockey": "岡村健司",
     "trainer": "山中尊",
     "mark": "△",
-    "win": 0.104,
+    "win": 0.103,
     "odds": 10,
     "pop": null,
     "pos": null,
@@ -39082,7 +39255,7 @@
     "jockey": "岡村健司",
     "trainer": "稲益貴",
     "mark": "▲",
-    "win": 0.113,
+    "win": 0.112,
     "odds": 17.4,
     "pop": null,
     "pos": null,
@@ -39340,6 +39513,176 @@
     "odds": 52.7,
     "pop": null,
     "pos": null,
+    "last3f": null
+   }
+  ],
+  "12/7(月) 第1日|8": [
+   {
+    "no": 10,
+    "gate": 7,
+    "name": "バイラノーチェ",
+    "style": "逃げ",
+    "jockey": "岡村健司",
+    "trainer": "川島一",
+    "mark": "○",
+    "win": 0.198,
+    "odds": 5.4,
+    "pop": 2,
+    "pos": 1,
+    "last3f": null
+   },
+   {
+    "no": 1,
+    "gate": 1,
+    "name": "コールブラック",
+    "style": "差し",
+    "jockey": "澤田龍哉",
+    "trainer": "山下之",
+    "mark": "▲",
+    "win": 0.129,
+    "odds": 5.8,
+    "pop": 3,
+    "pos": 2,
+    "last3f": null
+   },
+   {
+    "no": 4,
+    "gate": 4,
+    "name": "セレナエフォール",
+    "style": "差し",
+    "jockey": "張田昂",
+    "trainer": "新井清",
+    "mark": "☆",
+    "win": 0.049,
+    "odds": 17.5,
+    "pop": 5,
+    "pos": 3,
+    "last3f": null
+   },
+   {
+    "no": 5,
+    "gate": 5,
+    "name": "アルニラム",
+    "style": "差し",
+    "jockey": "川島正太郎",
+    "trainer": "岩崎真",
+    "mark": "◎",
+    "win": 0.302,
+    "odds": 1.8,
+    "pop": 1,
+    "pos": 4,
+    "last3f": null
+   },
+   {
+    "no": 3,
+    "gate": 3,
+    "name": "ラタランテラ",
+    "style": "先行",
+    "jockey": "和田譲治",
+    "trainer": "齊藤敏",
+    "mark": "",
+    "win": 0.034,
+    "odds": 26,
+    "pop": 11,
+    "pos": 5,
+    "last3f": null
+   },
+   {
+    "no": 9,
+    "gate": 7,
+    "name": "アイスリンディ",
+    "style": "差し",
+    "jockey": "山本大翔",
+    "trainer": "田中力",
+    "mark": "△",
+    "win": 0.086,
+    "odds": 17.1,
+    "pop": 4,
+    "pos": 6,
+    "last3f": null
+   },
+   {
+    "no": 2,
+    "gate": 2,
+    "name": "ポッドベッロ",
+    "style": "差し",
+    "jockey": "實川純一",
+    "trainer": "佐々功",
+    "mark": "",
+    "win": 0.036,
+    "odds": 28.7,
+    "pop": 8,
+    "pos": 7,
+    "last3f": null
+   },
+   {
+    "no": 6,
+    "gate": 5,
+    "name": "ゲンキイッパイ",
+    "style": "先行",
+    "jockey": "山口達弥",
+    "trainer": "林正人",
+    "mark": "",
+    "win": 0.048,
+    "odds": 19.1,
+    "pop": 7,
+    "pos": 8,
+    "last3f": null
+   },
+   {
+    "no": 7,
+    "gate": 6,
+    "name": "マルヒロナイト",
+    "style": "差し",
+    "jockey": "庄司大輔",
+    "trainer": "玉井等",
+    "mark": "",
+    "win": 0.016,
+    "odds": 80.3,
+    "pop": 12,
+    "pos": 9,
+    "last3f": null
+   },
+   {
+    "no": 8,
+    "gate": 6,
+    "name": "カムバック",
+    "style": "先行",
+    "jockey": "臼井健太郎",
+    "trainer": "岩崎真",
+    "mark": "△",
+    "win": 0.05,
+    "odds": 23.1,
+    "pop": 9,
+    "pos": 10,
+    "last3f": null
+   },
+   {
+    "no": 11,
+    "gate": 8,
+    "name": "コスタデラルス",
+    "style": "追込",
+    "jockey": "小杉亮",
+    "trainer": "山本学",
+    "mark": "",
+    "win": 0.027,
+    "odds": 27.2,
+    "pop": 6,
+    "pos": 11,
+    "last3f": null
+   },
+   {
+    "no": 12,
+    "gate": 8,
+    "name": "アーバンヒーロー",
+    "style": "差し",
+    "jockey": "仲野光馬",
+    "trainer": "玉井昇",
+    "mark": "",
+    "win": 0.024,
+    "odds": 28.4,
+    "pop": 10,
+    "pos": 12,
     "last3f": null
    }
   ]
