@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-07T01:19:22.493Z",
+ "builtAt": "2026-12-07T01:23:17.178Z",
  "today": "20261207",
  "nat1": 0.5498,
  "model": {
@@ -739,7 +739,7 @@
        "close": "13:09",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -749,31 +749,39 @@
          "name": "廣瀬凜",
          "grade": "A1",
          "p": 0.416,
-         "o": null
+         "o": 0
         },
         {
          "lane": 4,
          "name": "川島圭司",
          "grade": "A2",
          "p": 0.215,
-         "o": null
+         "o": 0
         },
         {
          "lane": 1,
          "name": "本橋克洋",
          "grade": "B1",
          "p": 0.193,
-         "o": null
+         "o": 1
         }
        ],
        "tri": {
         "k": "2-1-4",
         "p": 0.0705,
-        "o": null,
-        "ev": null
+        "o": 21.1,
+        "ev": 0.9
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "2-1-4",
+        "p": 0.058,
+        "o": 21.1,
+        "ev": 0.902,
+        "evNow": 1.225,
+        "cal": 2
+       },
        "conf": 0.163,
        "box3": "1-2-4",
        "ai": {
@@ -796,7 +804,7 @@
        "close": "13:35",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -806,31 +814,39 @@
          "name": "平野和明",
          "grade": "A2",
          "p": 0.504,
-         "o": null
+         "o": 1.1
         },
         {
          "lane": 5,
          "name": "上村純一",
          "grade": "A1",
          "p": 0.266,
-         "o": null
+         "o": 0
         },
         {
          "lane": 3,
          "name": "近藤颯斗",
          "grade": "B1",
          "p": 0.111,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-5-4",
         "p": 0.0693,
-        "o": null,
-        "ev": null
+        "o": 14.4,
+        "ev": 0.86
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "1-3-5",
+        "p": 0.054,
+        "o": 22.6,
+        "ev": 0.898,
+        "evNow": 1.22,
+        "cal": 2
+       },
        "conf": 0.291,
        "box3": "1-3-5",
        "ai": {
@@ -853,7 +869,7 @@
        "close": "14:02",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -863,31 +879,39 @@
          "name": "佐竹恒彦",
          "grade": "A2",
          "p": 0.501,
-         "o": null
+         "o": 1
         },
         {
          "lane": 2,
          "name": "永松良教",
          "grade": "B2",
          "p": 0.197,
-         "o": null
+         "o": 0
         },
         {
          "lane": 3,
          "name": "石岡将太",
          "grade": "A2",
          "p": 0.124,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-3",
         "p": 0.0655,
-        "o": null,
-        "ev": null
+        "o": 19.1,
+        "ev": 0.88
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-4",
+        "p": 0.028,
+        "o": 48.8,
+        "ev": 0.941,
+        "evNow": 1.381,
+        "cal": 2
+       },
        "conf": 0.229,
        "box3": "1-2-3",
        "ai": {
@@ -2387,7 +2411,7 @@
        "close": "13:21",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": true,
        "shobu": [],
@@ -2397,31 +2421,39 @@
          "name": "豊田結",
          "grade": "B1",
          "p": 0.327,
-         "o": null
+         "o": 1.1
         },
         {
          "lane": 2,
          "name": "中村辰也",
          "grade": "A2",
          "p": 0.285,
-         "o": null
+         "o": 0
         },
         {
          "lane": 5,
          "name": "山田亮太",
          "grade": "A1",
          "p": 0.155,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-5",
         "p": 0.0491,
-        "o": null,
-        "ev": null
+        "o": 32.8,
+        "ev": 0.87
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "2-1-3",
+        "p": 0.022,
+        "o": 59.1,
+        "ev": 0.91,
+        "evNow": 1.309,
+        "cal": 2
+       },
        "conf": 0.138,
        "box3": "1-2-5",
        "ai": {
@@ -2444,7 +2476,7 @@
        "close": "13:48",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": true,
        "shobu": [
@@ -2456,31 +2488,39 @@
          "name": "松田隆司",
          "grade": "B1",
          "p": 0.459,
-         "o": null
+         "o": 1
         },
         {
          "lane": 2,
          "name": "里岡右貴",
          "grade": "A1",
          "p": 0.343,
-         "o": null
+         "o": 0
         },
         {
          "lane": 3,
          "name": "岩永雅人",
          "grade": "A2",
          "p": 0.148,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-3",
         "p": 0.155,
-        "o": null,
-        "ev": null
+        "o": 9.9,
+        "ev": 0.97
        },
-       "grade": null,
-       "best": null,
+       "grade": "S",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-3",
+        "p": 0.137,
+        "o": 9.9,
+        "ev": 0.969,
+        "evNow": 1.352,
+        "cal": 2
+       },
        "conf": 0.324,
        "box3": "1-2-3",
        "ai": {
@@ -2503,7 +2543,7 @@
        "close": "14:18",
        "cls": "予選特賞",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": true,
        "shobu": [
@@ -2516,31 +2556,39 @@
          "name": "杉山裕也",
          "grade": "A2",
          "p": 0.91,
-         "o": null
+         "o": 1
         },
         {
          "lane": 3,
          "name": "三浦敬太",
          "grade": "A1",
          "p": 0.064,
-         "o": null
+         "o": 0
         },
         {
          "lane": 2,
          "name": "寺本昇平",
          "grade": "B1",
          "p": 0.01,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-3-2",
         "p": 0.1752,
-        "o": null,
-        "ev": null
+        "o": 7.8,
+        "ev": 0.97
        },
-       "grade": null,
-       "best": null,
+       "grade": "S",
+       "best": {
+        "kind": "3連単",
+        "k": "1-3-4",
+        "p": 0.057,
+        "o": 31.6,
+        "ev": 1.098,
+        "evNow": 1.802,
+        "cal": 2
+       },
        "conf": 0.78,
        "box3": "1-2-3",
        "ai": {
@@ -2555,7 +2603,9 @@
          "1-4"
         ],
         "cum3": 0.448,
-        "ev": []
+        "ev": [
+         "1-3-4"
+        ]
        }
       },
       {
@@ -2740,12 +2790,12 @@
      "name": "三国",
      "title": "１２月７日福井新聞社杯第３０回",
      "day": "第２日",
-     "exCount": 0,
+     "exCount": 1,
      "win1": 0.5268,
      "band": "morning",
      "trend": {
-      "label": "荒れ気味",
-      "text": "本日3R消化：1コース2勝（67%・ふだん53%）・3連単平均 22,767円・万舟33% → 荒れ気味",
+      "label": "ふつう",
+      "text": "本日4R消化：1コース3勝（75%・ふだん53%）・3連単平均 17,373円・万舟25% → ふつう",
       "src": "result"
      },
      "rec": null,
@@ -2776,21 +2826,21 @@
        "date": "20261207",
        "dayIdx": 2,
        "n": 12,
-       "done": 3,
-       "pred": 3,
-       "c1": 2,
-       "res": 3,
+       "done": 4,
+       "pred": 4,
+       "c1": 3,
+       "res": 4,
        "sum": {
-        "hit1": 1,
-        "in3": 2,
-        "p": 2,
+        "hit1": 2,
+        "in3": 3,
+        "p": 3,
         "b3": 0,
         "a3": 1,
-        "retW": 100,
-        "retP": 100,
+        "retW": 240,
+        "retP": 230,
         "retB3": 0,
         "retA3": 1080,
-        "betA3": 900
+        "betA3": 1200
        }
       }
      ],
@@ -2981,33 +3031,33 @@
          "lane": 1,
          "name": "細川裕子",
          "grade": "A1",
-         "p": 0.603,
+         "p": 0.612,
          "o": null
         },
         {
          "lane": 3,
          "name": "山下友貴",
          "grade": "A1",
-         "p": 0.141,
+         "p": 0.138,
          "o": null
         },
         {
          "lane": 5,
          "name": "高憧四季",
          "grade": "A1",
-         "p": 0.103,
+         "p": 0.101,
          "o": null
         }
        ],
        "tri": {
         "k": "1-3-5",
-        "p": 0.0622,
+        "p": 0.0633,
         "o": null,
         "ev": null
        },
        "grade": null,
        "best": null,
-       "conf": 0.322,
+       "conf": 0.331,
        "box3": "1-3-5",
        "ai": {
         "tri3": [
@@ -3020,7 +3070,7 @@
          "1-5",
          "1-2"
         ],
-        "cum3": 0.172,
+        "cum3": 0.175,
         "ev": []
        }
       },
@@ -3028,7 +3078,7 @@
        "r": 5,
        "close": "10:33",
        "cls": "予選",
-       "level": "pre",
+       "level": "ex",
        "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
@@ -3038,54 +3088,54 @@
          "lane": 4,
          "name": "吉川貴仁",
          "grade": "A1",
-         "p": 0.391,
+         "p": 0.388,
          "o": 1
         },
         {
          "lane": 2,
          "name": "渋谷明憲",
          "grade": "A1",
-         "p": 0.25,
+         "p": 0.277,
          "o": 0
         },
         {
          "lane": 1,
          "name": "桑原啓",
          "grade": "B1",
-         "p": 0.163,
+         "p": 0.151,
          "o": 2.7
         }
        ],
        "tri": {
         "k": "4-2-1",
-        "p": 0.0395,
+        "p": 0.0414,
         "o": 39.8,
-        "ev": 0.84
+        "ev": 0.85
        },
-       "grade": "C",
+       "grade": "B",
        "best": {
         "kind": "3連単",
-        "k": "4-1-2",
-        "p": 0.027,
-        "o": 40.7,
-        "ev": 0.839,
-        "evNow": 1.106,
+        "k": "4-2-1",
+        "p": 0.028,
+        "o": 39.8,
+        "ev": 0.848,
+        "evNow": 1.127,
         "cal": 2
        },
-       "conf": 0.163,
+       "conf": 0.177,
        "box3": "1-2-4",
        "ai": {
         "tri3": [
          "4-2-1",
-         "4-1-2",
-         "4-2-5"
+         "4-2-5",
+         "2-1-4"
         ],
         "ex3": [
          "4-2",
          "2-4",
          "4-1"
         ],
-        "cum3": 0.117,
+        "cum3": 0.123,
         "ev": []
        }
       },
@@ -3103,29 +3153,29 @@
          "lane": 1,
          "name": "田村慶",
          "grade": "B1",
-         "p": 0.499,
+         "p": 0.508,
          "o": 1.1
         },
         {
          "lane": 3,
          "name": "上田健太",
          "grade": "A2",
-         "p": 0.179,
+         "p": 0.177,
          "o": 0
         },
         {
          "lane": 6,
          "name": "萩原秀人",
          "grade": "A1",
-         "p": 0.132,
+         "p": 0.127,
          "o": 4.5
         }
        ],
        "tri": {
         "k": "1-3-4",
-        "p": 0.0602,
+        "p": 0.0615,
         "o": 28.7,
-        "ev": 0.9
+        "ev": 0.91
        },
        "grade": "A",
        "best": {
@@ -3133,11 +3183,11 @@
         "k": "1-4-3",
         "p": 0.025,
         "o": 52.7,
-        "ev": 0.912,
-        "evNow": 1.307,
+        "ev": 0.917,
+        "evNow": 1.319,
         "cal": 2
        },
-       "conf": 0.218,
+       "conf": 0.226,
        "box3": "1-3-6",
        "ai": {
         "tri3": [
@@ -3150,7 +3200,7 @@
          "1-4",
          "1-2"
         ],
-        "cum3": 0.159,
+        "cum3": 0.162,
         "ev": []
        }
       },
@@ -3168,27 +3218,27 @@
          "lane": 1,
          "name": "谷勝幸",
          "grade": "B1",
-         "p": 0.286,
+         "p": 0.293,
          "o": 1.2
         },
         {
          "lane": 3,
          "name": "山地正樹",
          "grade": "B1",
-         "p": 0.273,
+         "p": 0.272,
          "o": 3.7
         },
         {
          "lane": 2,
          "name": "横澤剛治",
          "grade": "A2",
-         "p": 0.188,
+         "p": 0.189,
          "o": 0
         }
        ],
        "tri": {
         "k": "1-2-3",
-        "p": 0.0392,
+        "p": 0.0406,
         "o": 16.7,
         "ev": 0.76
        },
@@ -3198,24 +3248,24 @@
         "k": "1-2-4",
         "p": 0.018,
         "o": 63.8,
-        "ev": 0.849,
-        "evNow": 1.154,
+        "ev": 0.854,
+        "evNow": 1.168,
         "cal": 2
        },
-       "conf": 0.084,
+       "conf": 0.088,
        "box3": "1-2-3",
        "ai": {
         "tri3": [
          "1-2-3",
          "1-2-4",
-         "3-1-2"
+         "1-3-2"
         ],
         "ex3": [
          "1-2",
          "3-2",
          "3-1"
         ],
-        "cum3": 0.097,
+        "cum3": 0.1,
         "ev": []
        }
       },
@@ -3233,27 +3283,27 @@
          "lane": 1,
          "name": "原豊土",
          "grade": "B1",
-         "p": 0.816,
+         "p": 0.821,
          "o": 1
         },
         {
          "lane": 3,
          "name": "松本博昭",
          "grade": "A2",
-         "p": 0.114,
+         "p": 0.112,
          "o": 0
         },
         {
          "lane": 6,
          "name": "森定晃史",
          "grade": "A2",
-         "p": 0.025,
+         "p": 0.024,
          "o": 0
         }
        ],
        "tri": {
         "k": "1-3-6",
-        "p": 0.1314,
+        "p": 0.1329,
         "o": 11.2,
         "ev": 0.98
        },
@@ -3261,13 +3311,13 @@
        "best": {
         "kind": "3連単",
         "k": "1-3-2",
-        "p": 0.072,
+        "p": 0.073,
         "o": 20.9,
-        "ev": 1.009,
-        "evNow": 1.51,
+        "ev": 1.016,
+        "evNow": 1.53,
         "cal": 2
        },
-       "conf": 0.615,
+       "conf": 0.624,
        "box3": "1-3-6",
        "ai": {
         "tri3": [
@@ -3280,7 +3330,7 @@
          "1-2",
          "1-6"
         ],
-        "cum3": 0.341,
+        "cum3": 0.346,
         "ev": [
          "1-3-2"
         ]
@@ -3300,27 +3350,27 @@
          "lane": 3,
          "name": "高憧四季",
          "grade": "A1",
-         "p": 0.392,
+         "p": 0.393,
          "o": 1.1
         },
         {
          "lane": 1,
          "name": "上野拓馬",
          "grade": "B1",
-         "p": 0.349,
+         "p": 0.354,
          "o": 2.7
         },
         {
          "lane": 4,
          "name": "川崎智幸",
          "grade": "A2",
-         "p": 0.136,
+         "p": 0.132,
          "o": 8.2
         }
        ],
        "tri": {
         "k": "1-3-4",
-        "p": 0.0863,
+        "p": 0.0878,
         "o": 16.1,
         "ev": 0.88
        },
@@ -3328,13 +3378,13 @@
        "best": {
         "kind": "3連単",
         "k": "1-3-4",
-        "p": 0.072,
+        "p": 0.073,
         "o": 16.1,
-        "ev": 0.881,
-        "evNow": 1.16,
+        "ev": 0.885,
+        "evNow": 1.169,
         "cal": 2
        },
-       "conf": 0.244,
+       "conf": 0.249,
        "box3": "1-3-4",
        "ai": {
         "tri3": [
@@ -3347,7 +3397,7 @@
          "3-1",
          "3-4"
         ],
-        "cum3": 0.213,
+        "cum3": 0.216,
         "ev": []
        }
       },
@@ -3356,7 +3406,7 @@
        "close": "13:17",
        "cls": "予選特賞",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [],
@@ -3365,33 +3415,41 @@
          "lane": 1,
          "name": "小林孝彰",
          "grade": "B1",
-         "p": 0.567,
-         "o": null
+         "p": 0.572,
+         "o": 1
         },
         {
          "lane": 4,
          "name": "森悠稀",
          "grade": "A2",
-         "p": 0.217,
-         "o": null
+         "p": 0.211,
+         "o": 6
         },
         {
          "lane": 3,
          "name": "新井英孝",
          "grade": "B1",
-         "p": 0.079,
-         "o": null
+         "p": 0.078,
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-3-4",
-        "p": 0.0616,
-        "o": null,
-        "ev": null
+        "p": 0.0613,
+        "o": 30.4,
+        "ev": 0.92
        },
-       "grade": null,
-       "best": null,
-       "conf": 0.292,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "1-4-3",
+        "p": 0.036,
+        "o": 39.1,
+        "ev": 0.951,
+        "evNow": 1.393,
+        "cal": 2
+       },
+       "conf": 0.294,
        "box3": "1-3-4",
        "ai": {
         "tri3": [
@@ -3413,7 +3471,7 @@
        "close": "13:50",
        "cls": "記者特選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [],
@@ -3422,33 +3480,41 @@
          "lane": 1,
          "name": "渋谷明憲",
          "grade": "A1",
-         "p": 0.606,
-         "o": null
+         "p": 0.615,
+         "o": 1.5
         },
         {
          "lane": 3,
          "name": "岩崎正哉",
          "grade": "A2",
-         "p": 0.174,
-         "o": null
+         "p": 0.171,
+         "o": 0
         },
         {
          "lane": 4,
          "name": "上田健太",
          "grade": "A2",
-         "p": 0.072,
-         "o": null
+         "p": 0.07,
+         "o": 2.2
         }
        ],
        "tri": {
         "k": "1-3-4",
-        "p": 0.0639,
-        "o": null,
-        "ev": null
+        "p": 0.0649,
+        "o": 24.3,
+        "ev": 0.9
        },
-       "grade": null,
-       "best": null,
-       "conf": 0.316,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "1-4-3",
+        "p": 0.03,
+        "o": 43.7,
+        "ev": 0.913,
+        "evNow": 1.299,
+        "cal": 2
+       },
+       "conf": 0.326,
        "box3": "1-3-4",
        "ai": {
         "tri3": [
@@ -3461,7 +3527,7 @@
          "1-2",
          "1-4"
         ],
-        "cum3": 0.164,
+        "cum3": 0.167,
         "ev": []
        }
       },
@@ -3470,7 +3536,7 @@
        "close": "14:26",
        "cls": "カニ坊選抜",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": false,
        "shobu": [],
@@ -3479,33 +3545,41 @@
          "lane": 1,
          "name": "吉川貴仁",
          "grade": "A1",
-         "p": 0.851,
-         "o": null
+         "p": 0.856,
+         "o": 1
         },
         {
          "lane": 2,
          "name": "森定晃史",
          "grade": "A2",
          "p": 0.049,
-         "o": null
+         "o": 0
         },
         {
          "lane": 3,
          "name": "芝田浩治",
          "grade": "A2",
-         "p": 0.047,
-         "o": null
+         "p": 0.046,
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-3",
-        "p": 0.1275,
-        "o": null,
-        "ev": null
+        "p": 0.1302,
+        "o": 6,
+        "ev": 0.86
        },
-       "grade": null,
-       "best": null,
-       "conf": 0.646,
+       "grade": "S",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-5",
+        "p": 0.03,
+        "o": 49.7,
+        "ev": 0.979,
+        "evNow": 1.487,
+        "cal": 2
+       },
+       "conf": 0.656,
        "box3": "1-2-3",
        "ai": {
         "tri3": [
@@ -3518,7 +3592,7 @@
          "1-3",
          "1-4"
         ],
-        "cum3": 0.307,
+        "cum3": 0.313,
         "ev": []
        }
       }
@@ -3667,7 +3741,7 @@
        "close": "10:28",
        "cls": "一般",
        "level": "ex",
-       "oddsKind": "pre",
+       "oddsKind": "snap",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -3684,30 +3758,30 @@
          "name": "真子奈津",
          "grade": "B1",
          "p": 0.217,
-         "o": 4.2
+         "o": 4.5
         },
         {
          "lane": 4,
          "name": "島倉都",
          "grade": "B1",
          "p": 0.082,
-         "o": 7.5
+         "o": 6.7
         }
        ],
        "tri": {
         "k": "1-2-4",
         "p": 0.1109,
-        "o": 12.2,
-        "ev": 0.9
+        "o": 11.7,
+        "ev": 0.88
        },
-       "grade": "A",
+       "grade": "B",
        "best": {
         "kind": "3連単",
         "k": "1-2-4",
-        "p": 0.097,
-        "o": 12.2,
-        "ev": 0.897,
-        "evNow": 1.182,
+        "p": 0.098,
+        "o": 11.7,
+        "ev": 0.885,
+        "evNow": 1.152,
         "cal": 2
        },
        "conf": 0.341,
@@ -3724,9 +3798,7 @@
          "1-4"
         ],
         "cum3": 0.272,
-        "ev": [
-         "1-2-5"
-        ]
+        "ev": []
        }
       },
       {
@@ -4059,7 +4131,7 @@
        "close": "13:25",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -4069,31 +4141,39 @@
          "name": "塩崎桐加",
          "grade": "B1",
          "p": 0.411,
-         "o": null
+         "o": 1.9
         },
         {
          "lane": 3,
          "name": "若狭奈美",
          "grade": "A1",
          "p": 0.287,
-         "o": null
+         "o": 2.7
         },
         {
          "lane": 1,
          "name": "加藤奈月",
          "grade": "B1",
          "p": 0.227,
-         "o": null
+         "o": 2.1
         }
        ],
        "tri": {
         "k": "2-1-3",
         "p": 0.0783,
-        "o": null,
-        "ev": null
+        "o": 14.1,
+        "ev": 0.83
        },
-       "grade": null,
-       "best": null,
+       "grade": "C",
+       "best": {
+        "kind": "3連単",
+        "k": "2-1-3",
+        "p": 0.074,
+        "o": 14.1,
+        "ev": 0.833,
+        "evNow": 1.04,
+        "cal": 2
+       },
        "conf": 0.267,
        "box3": "1-2-3",
        "ai": {
@@ -4116,7 +4196,7 @@
        "close": "13:54",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -4126,31 +4206,39 @@
          "name": "角ひとみ",
          "grade": "A2",
          "p": 0.67,
-         "o": null
+         "o": 1.3
         },
         {
          "lane": 2,
          "name": "長尾萌加",
          "grade": "B1",
          "p": 0.169,
-         "o": null
+         "o": 2.4
         },
         {
          "lane": 5,
          "name": "津田裕絵",
          "grade": "B1",
          "p": 0.093,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-5",
         "p": 0.1044,
-        "o": null,
-        "ev": null
+        "o": 9.9,
+        "ev": 0.88
        },
-       "grade": null,
-       "best": null,
+       "grade": "S",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-4",
+        "p": 0.028,
+        "o": 55.6,
+        "ev": 1.006,
+        "evNow": 1.573,
+        "cal": 2
+       },
        "conf": 0.417,
        "box3": "1-2-5",
        "ai": {
@@ -4165,7 +4253,9 @@
          "2-1"
         ],
         "cum3": 0.249,
-        "ev": []
+        "ev": [
+         "1-2-4"
+        ]
        }
       },
       {
@@ -5129,7 +5219,7 @@
        "close": "13:31",
        "cls": "特選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": true,
        "shobu": [],
@@ -5139,31 +5229,39 @@
          "name": "中嶋健一",
          "grade": "A2",
          "p": 0.612,
-         "o": null
+         "o": 1.5
         },
         {
          "lane": 2,
          "name": "深井利寿",
          "grade": "A1",
          "p": 0.155,
-         "o": null
+         "o": 0
         },
         {
          "lane": 3,
          "name": "横川聖志",
          "grade": "A2",
          "p": 0.108,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-3",
         "p": 0.0833,
-        "o": null,
-        "ev": null
+        "o": 22,
+        "ev": 0.95
        },
-       "grade": null,
-       "best": null,
+       "grade": "S",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-5",
+        "p": 0.032,
+        "o": 51,
+        "ev": 1.035,
+        "evNow": 1.65,
+        "cal": 2
+       },
        "conf": 0.32,
        "box3": "1-2-3",
        "ai": {
@@ -5178,7 +5276,9 @@
          "1-5"
         ],
         "cum3": 0.216,
-        "ev": []
+        "ev": [
+         "1-2-5"
+        ]
        }
       },
       {
@@ -5186,7 +5286,7 @@
        "close": "14:10",
        "cls": "特選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": true,
        "shobu": [
@@ -5199,31 +5299,39 @@
          "name": "権藤俊光",
          "grade": "A1",
          "p": 0.733,
-         "o": null
+         "o": 1.5
         },
         {
          "lane": 4,
          "name": "山ノ内雅",
          "grade": "A2",
          "p": 0.08,
-         "o": null
+         "o": 4.5
         },
         {
          "lane": 3,
          "name": "黄金井力",
          "grade": "B1",
          "p": 0.066,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-4",
         "p": 0.0702,
-        "o": null,
-        "ev": null
+        "o": 27.2,
+        "ev": 0.94
        },
-       "grade": null,
-       "best": null,
+       "grade": "S",
+       "best": {
+        "kind": "3連単",
+        "k": "1-4-3",
+        "p": 0.031,
+        "o": 44.8,
+        "ev": 0.954,
+        "evNow": 1.41,
+        "cal": 2
+       },
        "conf": 0.448,
        "box3": "1-3-4",
        "ai": {
@@ -6672,7 +6780,7 @@
        "close": "13:29",
        "cls": "一般戦",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -6682,31 +6790,38 @@
          "name": "鶴田勇雄",
          "grade": "A2",
          "p": 0.651,
-         "o": null
+         "o": 1
         },
         {
          "lane": 2,
          "name": "山本景士",
          "grade": "B1",
          "p": 0.115,
-         "o": null
+         "o": 0
         },
         {
          "lane": 3,
          "name": "村上奈穂",
          "grade": "B1",
          "p": 0.091,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-3",
         "p": 0.0719,
-        "o": null,
-        "ev": null
+        "o": 5.8,
+        "ev": 0.42
        },
-       "grade": null,
-       "best": null,
+       "grade": "S",
+       "best": {
+        "kind": "3連単",
+        "k": "1-4-3",
+        "p": 0.026,
+        "o": 51.6,
+        "ev": 1.348,
+        "cal": false
+       },
        "conf": 0.34,
        "box3": "1-2-3",
        "ai": {
@@ -6721,7 +6836,12 @@
          "1-4"
         ],
         "cum3": 0.183,
-        "ev": []
+        "ev": [
+         "1-2-5",
+         "1-3-4",
+         "1-4-2",
+         "1-4-3"
+        ]
        }
       },
       {
@@ -6729,7 +6849,7 @@
        "close": "13:58",
        "cls": "一般特選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -6739,31 +6859,39 @@
          "name": "安井瑞紀",
          "grade": "A2",
          "p": 0.716,
-         "o": null
+         "o": 1
         },
         {
          "lane": 2,
          "name": "富永正人",
          "grade": "B1",
          "p": 0.096,
-         "o": null
+         "o": 0
         },
         {
          "lane": 3,
          "name": "土井祥伍",
          "grade": "B1",
          "p": 0.076,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-3",
         "p": 0.0873,
-        "o": null,
-        "ev": null
+        "o": 9.1,
+        "ev": 0.84
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-5",
+        "p": 0.049,
+        "o": 27.5,
+        "ev": 0.941,
+        "evNow": 1.343,
+        "cal": 2
+       },
        "conf": 0.434,
        "box3": "1-2-3",
        "ai": {
@@ -6786,7 +6914,7 @@
        "close": "14:24",
        "cls": "選抜戦",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -6796,31 +6924,39 @@
          "name": "濱崎直矢",
          "grade": "A2",
          "p": 0.677,
-         "o": null
+         "o": 1
         },
         {
          "lane": 2,
          "name": "中辻博訓",
          "grade": "A2",
          "p": 0.191,
-         "o": null
+         "o": 0
         },
         {
          "lane": 3,
          "name": "渡邉俊介",
          "grade": "A1",
          "p": 0.054,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "1-2-3",
         "p": 0.1298,
-        "o": null,
-        "ev": null
+        "o": 6.4,
+        "ev": 0.87
        },
-       "grade": null,
-       "best": null,
+       "grade": "S",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-5",
+        "p": 0.051,
+        "o": 27.3,
+        "ev": 0.963,
+        "evNow": 1.403,
+        "cal": 2
+       },
        "conf": 0.432,
        "box3": "1-2-3",
        "ai": {
@@ -7422,7 +7558,7 @@
        "close": "13:05",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -7432,31 +7568,39 @@
          "name": "塩田北斗",
          "grade": "A1",
          "p": 0.643,
-         "o": null
+         "o": 4
         },
         {
          "lane": 2,
          "name": "久田敏之",
          "grade": "A1",
          "p": 0.164,
-         "o": null
+         "o": 2.4
         },
         {
          "lane": 5,
          "name": "石本裕武",
          "grade": "A1",
          "p": 0.078,
-         "o": null
+         "o": 4
         }
        ],
        "tri": {
         "k": "1-2-5",
         "p": 0.0916,
-        "o": null,
-        "ev": null
+        "o": 13.9,
+        "ev": 0.86
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-4",
+        "p": 0.048,
+        "o": 25.6,
+        "ev": 0.897,
+        "evNow": 1.225,
+        "cal": 2
+       },
        "conf": 0.365,
        "box3": "1-2-5",
        "ai": {
@@ -7479,7 +7623,7 @@
        "close": "13:36",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -7489,31 +7633,39 @@
          "name": "島村隆幸",
          "grade": "A1",
          "p": 0.686,
-         "o": null
+         "o": 1.7
         },
         {
          "lane": 3,
          "name": "茅原悠紀",
          "grade": "A1",
          "p": 0.162,
-         "o": null
+         "o": 2.3
         },
         {
          "lane": 5,
          "name": "中村日向",
          "grade": "A1",
          "p": 0.057,
-         "o": null
+         "o": 2.8
         }
        ],
        "tri": {
         "k": "1-3-2",
         "p": 0.0805,
-        "o": null,
-        "ev": null
+        "o": 21.5,
+        "ev": 0.89
        },
-       "grade": null,
-       "best": null,
+       "grade": "B",
+       "best": {
+        "kind": "3連単",
+        "k": "1-3-2",
+        "p": 0.056,
+        "o": 21.5,
+        "ev": 0.888,
+        "evNow": 1.194,
+        "cal": 2
+       },
        "conf": 0.418,
        "box3": "1-3-5",
        "ai": {
@@ -7536,7 +7688,7 @@
        "close": "14:07",
        "cls": "一般",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "一般",
        "lastPrelim": false,
        "shobu": [],
@@ -7546,31 +7698,39 @@
          "name": "竹田和哉",
          "grade": "A1",
          "p": 0.689,
-         "o": null
+         "o": 7.5
         },
         {
          "lane": 2,
          "name": "関浩哉",
          "grade": "A1",
          "p": 0.097,
-         "o": null
+         "o": 1.5
         },
         {
          "lane": 3,
          "name": "田中信一",
          "grade": "A1",
          "p": 0.087,
-         "o": null
+         "o": 2.5
         }
        ],
        "tri": {
         "k": "1-2-3",
         "p": 0.0833,
-        "o": null,
-        "ev": null
+        "o": 12.5,
+        "ev": 0.82
        },
-       "grade": null,
-       "best": null,
+       "grade": "C",
+       "best": {
+        "kind": "3連単",
+        "k": "1-2-4",
+        "p": 0.069,
+        "o": 15.4,
+        "ev": 0.844,
+        "evNow": 1.07,
+        "cal": 2
+       },
        "conf": 0.401,
        "box3": "1-2-3",
        "ai": {
@@ -8277,7 +8437,7 @@
        "close": "13:14",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": true,
        "shobu": [
@@ -8290,31 +8450,39 @@
          "name": "清水敦揮",
          "grade": "A2",
          "p": 0.373,
-         "o": null
+         "o": 3
         },
         {
          "lane": 2,
          "name": "山口裕二",
          "grade": "A1",
          "p": 0.339,
-         "o": null
+         "o": 0
         },
         {
          "lane": 4,
          "name": "北川幸典",
          "grade": "B1",
          "p": 0.167,
-         "o": null
+         "o": 0
         }
        ],
        "tri": {
         "k": "2-3-4",
         "p": 0.0842,
-        "o": null,
-        "ev": null
+        "o": 6.1,
+        "ev": 0.79
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "3-4-2",
+        "p": 0.036,
+        "o": 37.7,
+        "ev": 0.938,
+        "evNow": 1.359,
+        "cal": 2
+       },
        "conf": 0.252,
        "box3": "2-3-4",
        "ai": {
@@ -8337,7 +8505,7 @@
        "close": "13:44",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": true,
        "shobu": [
@@ -8351,31 +8519,39 @@
          "name": "海野康志",
          "grade": "A1",
          "p": 0.439,
-         "o": null
+         "o": 0
         },
         {
          "lane": 4,
          "name": "木村仁紀",
          "grade": "A1",
          "p": 0.249,
-         "o": null
+         "o": 0
         },
         {
          "lane": 1,
          "name": "西村秀樹",
          "grade": "B1",
          "p": 0.151,
-         "o": null
+         "o": 1.8
         }
        ],
        "tri": {
         "k": "2-4-3",
         "p": 0.0617,
-        "o": null,
-        "ev": null
+        "o": 27.4,
+        "ev": 0.91
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "2-4-3",
+        "p": 0.046,
+        "o": 27.4,
+        "ev": 0.913,
+        "evNow": 1.27,
+        "cal": 2
+       },
        "conf": 0.212,
        "box3": "1-2-4",
        "ai": {
@@ -8398,7 +8574,7 @@
        "close": "14:14",
        "cls": "予選",
        "level": "pre",
-       "oddsKind": null,
+       "oddsKind": "pre",
        "phase": "予選",
        "lastPrelim": true,
        "shobu": [],
@@ -8408,31 +8584,39 @@
          "name": "黒崎竜也",
          "grade": "A2",
          "p": 0.38,
-         "o": null
+         "o": 4.5
         },
         {
          "lane": 1,
          "name": "藤本紗弥",
          "grade": "B2",
          "p": 0.275,
-         "o": null
+         "o": 2.2
         },
         {
          "lane": 3,
          "name": "柴田朋哉",
          "grade": "B1",
          "p": 0.233,
-         "o": null
+         "o": 2.2
         }
        ],
        "tri": {
         "k": "2-1-3",
         "p": 0.0669,
-        "o": null,
-        "ev": null
+        "o": 35.7,
+        "ev": 0.93
        },
-       "grade": null,
-       "best": null,
+       "grade": "A",
+       "best": {
+        "kind": "3連単",
+        "k": "2-1-3",
+        "p": 0.038,
+        "o": 35.7,
+        "ev": 0.935,
+        "evNow": 1.344,
+        "cal": 2
+       },
        "conf": 0.214,
        "box3": "1-2-3",
        "ai": {
