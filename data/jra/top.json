@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-09T19:55:52.924Z",
+ "builtAt": "2026-12-10T05:10:04.825Z",
  "today": "2026-12-10",
  "model": {
   "built": "2026-12-07",
@@ -723,5 +723,58 @@
   "to": "9999-12-31",
   "kind": "単勝"
  },
- "days": []
+ "days": [
+  {
+   "date": "2026-12-13",
+   "venues": [
+    {
+     "venue": "阪神",
+     "races": [
+      {
+       "r": 11,
+       "name": "阪神ジュベナイルフィリーズ",
+       "grade": "GI",
+       "start": "15:40",
+       "surface": "芝",
+       "dist": 1600,
+       "n": 18,
+       "cls": 8,
+       "level": "base",
+       "conf": 0.066,
+       "gates": false,
+       "top": [
+        {
+         "no": null,
+         "waku": null,
+         "name": "リサナウト",
+         "p": 0.134,
+         "odds": null,
+         "jockey": "北村友一"
+        },
+        {
+         "no": null,
+         "waku": null,
+         "name": "ルークウォーム",
+         "p": 0.108,
+         "odds": null,
+         "jockey": "北村友一"
+        },
+        {
+         "no": null,
+         "waku": null,
+         "name": "ジーティーマイカ",
+         "p": 0.096,
+         "odds": null,
+         "jockey": "北村友一"
+        }
+       ],
+       "box3": [],
+       "rank": null,
+       "best": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
