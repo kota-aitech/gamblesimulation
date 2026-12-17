@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-16T19:03:09.127Z",
+ "builtAt": "2026-12-17T06:22:12.710Z",
  "today": "2026-12-17",
  "model": {
   "built": "2026-12-14",
@@ -723,5 +723,58 @@
   "to": "9999-12-31",
   "kind": "単勝"
  },
- "days": []
+ "days": [
+  {
+   "date": "2026-12-20",
+   "venues": [
+    {
+     "venue": "阪神",
+     "races": [
+      {
+       "r": 11,
+       "name": "朝日杯フューチュリティステークス",
+       "grade": "GI",
+       "start": "15:40",
+       "surface": "芝",
+       "dist": 1600,
+       "n": 18,
+       "cls": 8,
+       "level": "base",
+       "conf": 0.058,
+       "gates": false,
+       "top": [
+        {
+         "no": null,
+         "waku": null,
+         "name": "ブルージェイ",
+         "p": 0.146,
+         "odds": null,
+         "jockey": "浜中俊"
+        },
+        {
+         "no": null,
+         "waku": null,
+         "name": "レッチュベルク",
+         "p": 0.086,
+         "odds": null,
+         "jockey": "浜中俊"
+        },
+        {
+         "no": null,
+         "waku": null,
+         "name": "シェフザーデ",
+         "p": 0.081,
+         "odds": null,
+         "jockey": "浜中俊"
+        }
+       ],
+       "box3": [],
+       "rank": null,
+       "best": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
