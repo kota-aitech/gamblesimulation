@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-24T07:08:16.487Z",
+ "builtAt": "2026-12-24T12:34:30.841Z",
  "today": "2026-12-24",
  "model": {
   "built": "2026-12-14",
@@ -2154,34 +2154,46 @@
        "cls": 8,
        "level": "base",
        "conf": 0.152,
-       "gates": false,
+       "gates": true,
        "top": [
         {
-         "no": null,
-         "waku": null,
+         "no": 1,
+         "waku": 1,
          "name": "クロワデュノール",
-         "p": 0.16,
+         "p": 0.156,
          "odds": null,
-         "jockey": "岩田康誠"
+         "jockey": "C.デムーロ"
         },
         {
-         "no": null,
-         "waku": null,
+         "no": 15,
+         "waku": 8,
+         "name": "バステール",
+         "p": 0.145,
+         "odds": null,
+         "jockey": "川田将雅"
+        },
+        {
+         "no": 2,
+         "waku": 1,
          "name": "ダノンデサイル",
-         "p": 0.147,
+         "p": 0.143,
          "odds": null,
-         "jockey": "岩田康誠"
-        },
-        {
-         "no": null,
-         "waku": null,
-         "name": "マスカレードボール",
-         "p": 0.142,
-         "odds": null,
-         "jockey": "岩田康誠"
+         "jockey": "戸崎圭太"
         }
        ],
-       "box3": [],
+       "box3": [
+        1,
+        2,
+        15
+       ],
+       "umaren": {
+        "k": "1-15",
+        "p": 0.0495
+       },
+       "sanpuku": {
+        "k": "1-2-15",
+        "p": 0.028
+       },
        "rank": null,
        "best": null
       },
