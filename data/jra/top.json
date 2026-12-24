@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-24T00:22:28.762Z",
+ "builtAt": "2026-12-24T05:38:28.058Z",
  "today": "2026-12-24",
  "model": {
   "built": "2026-12-14",
@@ -723,5 +723,122 @@
   "to": "9999-12-31",
   "kind": "単勝"
  },
- "days": []
+ "days": [
+  {
+   "date": "2026-12-26",
+   "venues": [
+    {
+     "venue": "中山",
+     "races": [
+      {
+       "r": 11,
+       "name": "ホープフルステークス",
+       "grade": "GI",
+       "start": "15:45",
+       "surface": "芝",
+       "dist": 2000,
+       "n": 17,
+       "cls": 8,
+       "level": "base",
+       "conf": 0.09,
+       "gates": true,
+       "top": [
+        {
+         "no": 1,
+         "waku": 1,
+         "name": "ノヴァヴェローチェ",
+         "p": 0.215,
+         "odds": null,
+         "jockey": "北村友一"
+        },
+        {
+         "no": 4,
+         "waku": 2,
+         "name": "ショウナンガレオン",
+         "p": 0.097,
+         "odds": null,
+         "jockey": "鮫島克駿"
+        },
+        {
+         "no": 11,
+         "waku": 6,
+         "name": "スタースポット",
+         "p": 0.084,
+         "odds": null,
+         "jockey": "C.ルメール"
+        }
+       ],
+       "box3": [
+        1,
+        4,
+        11
+       ],
+       "umaren": {
+        "k": "1-4",
+        "p": 0.0449
+       },
+       "sanpuku": {
+        "k": "1-4-11",
+        "p": 0.0142
+       },
+       "rank": null,
+       "best": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "venues": [
+    {
+     "venue": "中山",
+     "races": [
+      {
+       "r": 11,
+       "name": "有馬記念",
+       "grade": "GI",
+       "start": "15:40",
+       "surface": "芝",
+       "dist": 2500,
+       "n": 16,
+       "cls": 8,
+       "level": "base",
+       "conf": 0.152,
+       "gates": false,
+       "top": [
+        {
+         "no": null,
+         "waku": null,
+         "name": "クロワデュノール",
+         "p": 0.16,
+         "odds": null,
+         "jockey": "岩田康誠"
+        },
+        {
+         "no": null,
+         "waku": null,
+         "name": "ダノンデサイル",
+         "p": 0.147,
+         "odds": null,
+         "jockey": "岩田康誠"
+        },
+        {
+         "no": null,
+         "waku": null,
+         "name": "マスカレードボール",
+         "p": 0.142,
+         "odds": null,
+         "jockey": "岩田康誠"
+        }
+       ],
+       "box3": [],
+       "rank": null,
+       "best": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
