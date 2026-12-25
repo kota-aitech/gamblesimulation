@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-25T12:22:28.938Z",
+ "builtAt": "2026-12-25T15:26:08.247Z",
  "tracks": {
   "oi": {
    "track": "大井",
@@ -6688,11 +6688,11 @@
     },
     "ev_sanpuku": {
      "races": 107,
-     "cost": 47900,
+     "cost": 48000,
      "ret": 21840,
      "hits": 6,
-     "pts": 479,
-     "roi": 0.4559,
+     "pts": 480,
+     "roi": 0.455,
      "hitRate": 0.0561,
      "avgPts": 4.5
     },
@@ -6902,13 +6902,13 @@
       },
       "ev_sanpuku": {
        "races": 11,
-       "cost": 3200,
+       "cost": 3300,
        "ret": 0,
        "hits": 0,
-       "pts": 32,
+       "pts": 33,
        "roi": 0,
        "hitRate": 0,
-       "avgPts": 2.9
+       "avgPts": 3
       },
       "box3_umaren": {
        "races": 12,
@@ -8595,11 +8595,11 @@
     },
     "ev_sanpuku": {
      "races": 108,
-     "cost": 46600,
+     "cost": 46700,
      "ret": 27000,
      "hits": 7,
-     "pts": 466,
-     "roi": 0.5794,
+     "pts": 467,
+     "roi": 0.5782,
      "hitRate": 0.0648,
      "avgPts": 4.3
     },
@@ -8736,11 +8736,11 @@
       },
       "ev_sanpuku": {
        "races": 11,
-       "cost": 7100,
+       "cost": 7200,
        "ret": 4420,
        "hits": 1,
-       "pts": 71,
-       "roi": 0.6225,
+       "pts": 72,
+       "roi": 0.6139,
        "hitRate": 0.0909,
        "avgPts": 6.5
       },
@@ -9386,38 +9386,74 @@
    },
    "byGrade": {
     "C": {
-     "races": 65,
-     "pre": 50,
+     "races": 64,
+     "pre": 49,
      "tally": {
       "box4_sanpuku": {
-       "races": 65,
-       "cost": 26000,
+       "races": 64,
+       "cost": 25600,
        "ret": 15510,
        "hits": 16,
-       "pts": 260,
-       "roi": 0.5965,
-       "hitRate": 0.2462,
+       "pts": 256,
+       "roi": 0.6059,
+       "hitRate": 0.25,
        "avgPts": 4
       },
       "box3_sanpuku": {
-       "races": 65,
-       "cost": 6500,
+       "races": 64,
+       "cost": 6400,
        "ret": 7390,
        "hits": 9,
-       "pts": 65,
-       "roi": 1.1369,
-       "hitRate": 0.1385,
+       "pts": 64,
+       "roi": 1.1547,
+       "hitRate": 0.1406,
        "avgPts": 1
       },
       "ev_umaren": {
-       "races": 65,
-       "cost": 7300,
+       "races": 64,
+       "cost": 7000,
        "ret": 10530,
        "hits": 5,
-       "pts": 73,
-       "roi": 1.4425,
-       "hitRate": 0.0769,
+       "pts": 70,
+       "roi": 1.5043,
+       "hitRate": 0.0781,
        "avgPts": 1.1
+      }
+     }
+    },
+    "B": {
+     "races": 20,
+     "pre": 17,
+     "tally": {
+      "box4_sanpuku": {
+       "races": 20,
+       "cost": 8000,
+       "ret": 4700,
+       "hits": 5,
+       "pts": 80,
+       "roi": 0.5875,
+       "hitRate": 0.25,
+       "avgPts": 4
+      },
+      "box3_sanpuku": {
+       "races": 20,
+       "cost": 2000,
+       "ret": 0,
+       "hits": 0,
+       "pts": 20,
+       "roi": 0,
+       "hitRate": 0,
+       "avgPts": 1
+      },
+      "ev_umaren": {
+       "races": 20,
+       "cost": 4500,
+       "ret": 0,
+       "hits": 0,
+       "pts": 45,
+       "roi": 0,
+       "hitRate": 0,
+       "avgPts": 2.3
       }
      }
     },
@@ -9490,42 +9526,6 @@
        "roi": 0,
        "hitRate": 0,
        "avgPts": 4
-      }
-     }
-    },
-    "B": {
-     "races": 19,
-     "pre": 16,
-     "tally": {
-      "box4_sanpuku": {
-       "races": 19,
-       "cost": 7600,
-       "ret": 4700,
-       "hits": 5,
-       "pts": 76,
-       "roi": 0.6184,
-       "hitRate": 0.2632,
-       "avgPts": 4
-      },
-      "box3_sanpuku": {
-       "races": 19,
-       "cost": 1900,
-       "ret": 0,
-       "hits": 0,
-       "pts": 19,
-       "roi": 0,
-       "hitRate": 0,
-       "avgPts": 1
-      },
-      "ev_umaren": {
-       "races": 19,
-       "cost": 4200,
-       "ret": 0,
-       "hits": 0,
-       "pts": 42,
-       "roi": 0,
-       "hitRate": 0,
-       "avgPts": 2.2
       }
      }
     }
