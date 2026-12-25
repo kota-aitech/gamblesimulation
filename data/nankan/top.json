@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-25T11:22:20.848Z",
+ "builtAt": "2026-12-25T11:24:41.392Z",
  "tracks": {
   "oi": {
    "track": "大井",
@@ -1378,16 +1378,6 @@
        "sanpuku": [
         {
          "c": [
-          3,
-          5,
-          7
-         ],
-         "p": 0.0145,
-         "odds": 71.9,
-         "ev": 1.05
-        },
-        {
-         "c": [
           4,
           5,
           7
@@ -1395,6 +1385,16 @@
          "p": 0.0115,
          "odds": 91.8,
          "ev": 1.05
+        },
+        {
+         "c": [
+          3,
+          5,
+          7
+         ],
+         "p": 0.0145,
+         "odds": 71.9,
+         "ev": 1.04
         },
         {
          "c": [
@@ -1521,7 +1521,7 @@
         "name": "ユーロハートビート",
         "mark": "○",
         "win": 0.103,
-        "top3": 0.437,
+        "top3": 0.438,
         "style": "差し",
         "jockey": "高橋優",
         "odds": 9.9
@@ -1559,7 +1559,7 @@
       "date": "2026-12-25",
       "grade": "C",
       "conf": 0.086,
-      "pTop": 0.176,
+      "pTop": 0.175,
       "ev": {
        "umaren": 0.83,
        "sanpuku": 0.88
@@ -1707,8 +1707,8 @@
         "gate": 2,
         "name": "ノアサンサン",
         "mark": "◎",
-        "win": 0.176,
-        "top3": 0.455,
+        "win": 0.175,
+        "top3": 0.454,
         "style": "先行",
         "jockey": "藤本現暉",
         "odds": 3.8
@@ -1719,7 +1719,7 @@
         "name": "ココミサイル",
         "mark": "○",
         "win": 0.158,
-        "top3": 0.411,
+        "top3": 0.412,
         "style": "先行",
         "jockey": "松崎正泰",
         "odds": 4.5
@@ -1730,7 +1730,7 @@
         "name": "アフリカンブラック",
         "mark": "▲",
         "win": 0.109,
-        "top3": 0.318,
+        "top3": 0.319,
         "style": "追込",
         "jockey": "安藤洋一",
         "odds": 7.8
@@ -2458,20 +2458,20 @@
       "cls": "檜坂賞 Ｂ３(二) 選抜特別",
       "date": "2026-12-25",
       "grade": "C",
-      "conf": 0.226,
-      "pTop": 0.424,
+      "conf": 0.216,
+      "pTop": 0.41,
       "ev": {
-       "umaren": 0.74,
-       "sanpuku": 0.82
+       "umaren": 0.73,
+       "sanpuku": 0.83
       },
       "nPos": {
        "umaren": 0,
        "sanpuku": 0
       },
       "pace": "H",
-      "oddsSrc": "暫定(発走28分前)",
-      "oddsAt": "2026-12-25T11:21:51.747Z",
-      "oddsUpd": "2026年12月25日 20:20",
+      "oddsSrc": "暫定(発走26分前)",
+      "oddsAt": "2026-12-25T11:24:09.775Z",
+      "oddsUpd": "2026年12月25日 20:22",
       "bets": {
        "umaren": [],
        "sanpuku": []
@@ -2520,7 +2520,7 @@
         15,
         8,
         3,
-        "△"
+        "☆"
        ],
        [
         2,
@@ -2556,7 +2556,7 @@
         11,
         6,
         5.2,
-        ""
+        "△"
        ],
        [
         10,
@@ -2568,7 +2568,7 @@
         7,
         4,
         7.4,
-        "☆"
+        ""
        ],
        [
         3,
@@ -2619,8 +2619,8 @@
         "gate": 4,
         "name": "タイセツレーヴ",
         "mark": "◎",
-        "win": 0.424,
-        "top3": 0.842,
+        "win": 0.41,
+        "top3": 0.83,
         "style": "先行",
         "jockey": "矢野貴之",
         "odds": 1.2
@@ -2630,33 +2630,33 @@
         "gate": 3,
         "name": "サヨノホーチュラス",
         "mark": "○",
-        "win": 0.1,
+        "win": 0.102,
         "top3": 0.286,
         "style": "先行",
         "jockey": "西啓太",
-        "odds": 18.8
+        "odds": 17.6
        },
        {
         "no": 14,
         "gate": 7,
         "name": "トクシーティグレ",
         "mark": "▲",
-        "win": 0.076,
-        "top3": 0.271,
+        "win": 0.084,
+        "top3": 0.29,
         "style": "差し",
         "jockey": "本田正重",
-        "odds": 16.7
+        "odds": 14
        },
        {
         "no": 5,
         "gate": 3,
         "name": "グロワールスカイ",
         "mark": "△",
-        "win": 0.061,
-        "top3": 0.212,
+        "win": 0.059,
+        "top3": 0.206,
         "style": "差し",
         "jockey": "和田譲治",
-        "odds": 24.9
+        "odds": 24.5
        }
       ]
      }
@@ -5720,48 +5720,48 @@
  },
  "record": {
   "大井": {
-   "races": 115,
-   "winRate": 0.4261,
-   "winInTop3": 0.7565,
+   "races": 116,
+   "winRate": 0.4224,
+   "winInTop3": 0.75,
    "tally": {
     "box3_umaren": {
-     "races": 115,
-     "cost": 34500,
+     "races": 116,
+     "cost": 34800,
      "ret": 34880,
      "hits": 51,
-     "pts": 345,
-     "roi": 1.011,
-     "hitRate": 0.4435,
+     "pts": 348,
+     "roi": 1.0023,
+     "hitRate": 0.4397,
      "avgPts": 3
     },
     "box3_sanpuku": {
-     "races": 115,
-     "cost": 11500,
+     "races": 116,
+     "cost": 11600,
      "ret": 10940,
      "hits": 18,
-     "pts": 115,
-     "roi": 0.9513,
-     "hitRate": 0.1565,
+     "pts": 116,
+     "roi": 0.9431,
+     "hitRate": 0.1552,
      "avgPts": 1
     },
     "box4_umaren": {
-     "races": 115,
-     "cost": 69000,
+     "races": 116,
+     "cost": 69600,
      "ret": 51010,
      "hits": 63,
-     "pts": 690,
-     "roi": 0.7393,
-     "hitRate": 0.5478,
+     "pts": 696,
+     "roi": 0.7329,
+     "hitRate": 0.5431,
      "avgPts": 6
     },
     "box4_sanpuku": {
-     "races": 115,
-     "cost": 46000,
+     "races": 116,
+     "cost": 46400,
      "ret": 23330,
      "hits": 29,
-     "pts": 460,
-     "roi": 0.5072,
-     "hitRate": 0.2522,
+     "pts": 464,
+     "roi": 0.5028,
+     "hitRate": 0.25,
      "avgPts": 4
     },
     "ev_umaren": {
@@ -6452,7 +6452,7 @@
     },
     "12/25(金) 第2日": {
      "date": "2026-12-25",
-     "races": 8,
+     "races": 9,
      "win": 3,
      "top3": 6,
      "tally": {
@@ -6477,51 +6477,51 @@
        "avgPts": 6.1
       },
       "box3_umaren": {
-       "races": 8,
-       "cost": 2400,
+       "races": 9,
+       "cost": 2700,
        "ret": 290,
        "hits": 1,
-       "pts": 24,
-       "roi": 0.1208,
-       "hitRate": 0.125,
+       "pts": 27,
+       "roi": 0.1074,
+       "hitRate": 0.1111,
        "avgPts": 3
       },
       "box3_sanpuku": {
-       "races": 8,
-       "cost": 800,
+       "races": 9,
+       "cost": 900,
        "ret": 0,
        "hits": 0,
-       "pts": 8,
+       "pts": 9,
        "roi": 0,
        "hitRate": 0,
        "avgPts": 1
       },
       "box4_umaren": {
-       "races": 8,
-       "cost": 4800,
+       "races": 9,
+       "cost": 5400,
        "ret": 1170,
        "hits": 2,
-       "pts": 48,
-       "roi": 0.2437,
-       "hitRate": 0.25,
+       "pts": 54,
+       "roi": 0.2167,
+       "hitRate": 0.2222,
        "avgPts": 6
       },
       "box4_sanpuku": {
-       "races": 8,
-       "cost": 3200,
+       "races": 9,
+       "cost": 3600,
        "ret": 1060,
        "hits": 1,
-       "pts": 32,
-       "roi": 0.3312,
-       "hitRate": 0.125,
+       "pts": 36,
+       "roi": 0.2944,
+       "hitRate": 0.1111,
        "avgPts": 4
       }
      },
      "oddsSrc": {
-      "締切前": 8
+      "締切前": 9
      },
-     "winRate": 0.375,
-     "top3Rate": 0.75
+     "winRate": 0.3333,
+     "top3Rate": 0.6667
     }
    },
    "byGrade": {
@@ -7643,13 +7643,13 @@
     },
     "ev_sanpuku": {
      "races": 109,
-     "cost": 42000,
+     "cost": 41900,
      "ret": 24720,
      "hits": 5,
-     "pts": 420,
-     "roi": 0.5886,
+     "pts": 419,
+     "roi": 0.59,
      "hitRate": 0.0459,
-     "avgPts": 3.9
+     "avgPts": 3.8
     },
     "box3_umaren": {
      "races": 120,
@@ -8375,13 +8375,13 @@
       },
       "ev_sanpuku": {
        "races": 9,
-       "cost": 5300,
+       "cost": 5200,
        "ret": 0,
        "hits": 0,
-       "pts": 53,
+       "pts": 52,
        "roi": 0,
        "hitRate": 0,
-       "avgPts": 5.9
+       "avgPts": 5.8
       },
       "box3_umaren": {
        "races": 12,
@@ -8585,21 +8585,21 @@
    "tally": {
     "ev_umaren": {
      "races": 108,
-     "cost": 20300,
+     "cost": 20200,
      "ret": 19820,
      "hits": 10,
-     "pts": 203,
-     "roi": 0.9764,
+     "pts": 202,
+     "roi": 0.9812,
      "hitRate": 0.0926,
      "avgPts": 1.9
     },
     "ev_sanpuku": {
      "races": 108,
-     "cost": 46700,
+     "cost": 46600,
      "ret": 27000,
      "hits": 7,
-     "pts": 467,
-     "roi": 0.5782,
+     "pts": 466,
+     "roi": 0.5794,
      "hitRate": 0.0648,
      "avgPts": 4.3
     },
@@ -8653,13 +8653,13 @@
      "tally": {
       "ev_umaren": {
        "races": 11,
-       "cost": 1200,
+       "cost": 1100,
        "ret": 5380,
        "hits": 2,
-       "pts": 12,
-       "roi": 4.4833,
+       "pts": 11,
+       "roi": 4.8909,
        "hitRate": 0.1818,
-       "avgPts": 1.1
+       "avgPts": 1
       },
       "ev_sanpuku": {
        "races": 11,
@@ -9219,13 +9219,13 @@
       },
       "ev_sanpuku": {
        "races": 9,
-       "cost": 3100,
+       "cost": 3000,
        "ret": 2070,
        "hits": 1,
-       "pts": 31,
-       "roi": 0.6677,
+       "pts": 30,
+       "roi": 0.69,
        "hitRate": 0.1111,
-       "avgPts": 3.4
+       "avgPts": 3.3
       }
      },
      "oddsSrc": {
@@ -9411,11 +9411,11 @@
       },
       "ev_umaren": {
        "races": 65,
-       "cost": 7400,
+       "cost": 7300,
        "ret": 10530,
        "hits": 5,
-       "pts": 74,
-       "roi": 1.423,
+       "pts": 73,
+       "roi": 1.4425,
        "hitRate": 0.0769,
        "avgPts": 1.1
       }
